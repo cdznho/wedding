@@ -1,0 +1,320 @@
+- generic [ref=e34]:
+  - navigation "Primary navigation" [ref=e1]:
+    - link "M & C" [ref=e2] [cursor=pointer]:
+      - /url: ./
+    - generic [ref=e3]:
+      - link "Weekend" [ref=e565] [cursor=pointer]:
+        - /url: "#weekend"
+      - link "Details" [ref=e566] [cursor=pointer]:
+        - /url: "#details"
+      - link "RSVP ✦" [ref=e567] [cursor=pointer]:
+        - /url: "#rsvp"
+      - link "Private planner" [ref=e7] [cursor=pointer]:
+        - /url: ./planner
+  - group "Language" [ref=e8]:
+    - button "English" [ref=e9] [cursor=pointer]
+    - button "Español" [ref=e17] [cursor=pointer]
+    - button "Nederlands" [active] [ref=e23] [cursor=pointer]
+  - button "Zee aan" [ref=e568] [cursor=pointer]
+  - main [ref=e35]:
+    - generic [ref=e36]:
+      - img [ref=e38]:
+        - generic [ref=e41]: PLAYA DEL CARMEN · MÉXICO · MAY 01 · 2027 ·
+        - generic [ref=e42]:
+          - generic [ref=e43]: save
+          - generic [ref=e44]: the date
+      - generic [ref=e45]:
+        - generic [ref=e47]: Instapkaart · Persoonlijke uitnodiging
+        - generic [ref=e49]: Welkom aan boord
+      - heading "Mariana & Cedric" [level=1] [ref=e50]:
+        - generic [ref=e51]: Mariana
+        - emphasis [ref=e52]: "&"
+        - generic [ref=e53]: Cedric
+      - generic [ref=e54]:
+        - generic [ref=e56]: Van Irapuato
+        - generic [ref=e58]: en Wevelgem
+        - generic [ref=e60]: naar de rest van de wereld
+        - strong [ref=e62]: Playa del Carmen · 01.05.27
+      - generic [ref=e64]:
+        - figure [ref=e65]:
+          - generic [ref=e68]: TEOTIHUACÁN · 05:42
+        - figure [ref=e69]:
+          - generic [ref=e72]: DUBAI · RODE DUINEN
+        - generic [ref=e73]:
+          - generic [ref=e74]: AANKOMST
+          - generic [ref=e75]: MEI 2027
+      - generic [ref=e80]:
+        - generic [ref=e81]: Aftellen · viering
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]: "258"
+            - generic [ref=e85]: Dagen
+          - generic [ref=e86]:
+            - generic [ref=e87]: "06"
+            - generic [ref=e88]: Uren
+          - generic [ref=e89]:
+            - generic [ref=e90]: "40"
+            - generic [ref=e91]: Minuten
+          - generic [ref=e92]:
+            - generic [ref=e93]: "06"
+            - generic [ref=e94]: Seconden
+          - generic [ref=e97]:
+            - generic [ref=e98]: Noteer de data
+            - generic [ref=e99]: Vrijdag 30 april & zaterdag 1 mei 2027
+            - generic [ref=e100]: Blue Venado · Playa del Carmen
+      - paragraph [ref=e101]: Scroll voor het hele verhaal ↓
+    - generic [ref=e102]: MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · NOTEER DE DATUM · ☀ · EEN BRUILOFT AAN ZEE · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · NOTEER DE DATUM · ☀ · EEN BRUILOFT AAN ZEE · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · NOTEER DE DATUM · ☀ · EEN BRUILOFT AAN ZEE · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · NOTEER DE DATUM · ☀ · EEN BRUILOFT AAN ZEE · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · NOTEER DE DATUM · ☀ · EEN BRUILOFT AAN ZEE · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · NOTEER DE DATUM · ☀ · EEN BRUILOFT AAN ZEE · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · NOTEER DE DATUM · ☀ · EEN BRUILOFT AAN ZEE · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · NOTEER DE DATUM · ☀ · EEN BRUILOFT AAN ZEE · ☀ ·
+    - generic [ref=e105]:
+      - generic [ref=e106]:
+        - generic [ref=e107]: Hoofdstuk Een · Mexico-Stad
+        - heading [level=2] [ref=e569]:
+          - text: Een
+          - emphasis [ref=e109]: Le Wagon
+          - text: liefdesverhaal.
+        - paragraph [ref=e110]: We ontmoetten elkaar in Mexico-Stad. Cedric kwam Data Science geven bij Le Wagon; Mariana maakte deel uit van het Le Wagon Mexico-team dat alles draaiende hield. Eén batch werd één kus, daarna een reis naar Quintana Roo, en toen een hele wereld vol stempels in het paspoort.
+        - paragraph [ref=e111]: Vier jaar later willen we er nog één stempel bij — en we zouden jou er graag bij hebben.
+        - generic [ref=e112]:
+          - generic [ref=e113]: ✦
+          - generic [ref=e114]: Riviera Maya, Quintana Roo
+          - generic [ref=e115]: ✦
+      - generic [ref=e116]:
+        - figure [ref=e117]:
+          - generic [ref=e120]: GUANAJUATO
+        - figure [ref=e121]:
+          - generic [ref=e123]: PUERTO ESCONDIDO
+        - figure [ref=e124]:
+          - generic [ref=e127]: NINH BÌNH
+        - generic [ref=e128]:
+          - generic [ref=e129]: SINDS 2024
+          - generic [ref=e130]: MEXICO
+    - generic [ref=e135]:
+      - generic [ref=e136]:
+        - generic [ref=e137]:
+          - generic [ref=e138]: Hoofdstuk Twee · Zes dagen
+          - heading [level=2] [ref=e570]:
+            - text: Het
+            - emphasis [ref=e140]: weekend
+            - text: "-programma"
+        - generic [ref=e141]:
+          - generic [ref=e142]: 29 apr — 4 mei
+          - generic [ref=e143]: Riviera Maya, QR
+      - generic [ref=e144]:
+        - article [ref=e571]:
+          - generic [ref=e572]:
+            - generic [ref=e573]: DO
+            - generic [ref=e574]: 29 april
+          - heading "Icebreaker-activiteit" [level=3] [ref=e576]
+          - button "Snorkelen op Cozumel" [ref=e578] [cursor=pointer]:
+            - generic [ref=e579]: Dagtrip
+            - generic [ref=e580]:
+              - generic [ref=e581]: Snorkelen op Cozumel
+              - generic [ref=e582]: Lees meer ↗
+            - generic [ref=e583]: ↗
+          - generic [ref=e584]: OPTIONEEL
+        - article [ref=e585]:
+          - generic [ref=e586]:
+            - generic [ref=e587]: VRI
+            - generic [ref=e588]: 30 april
+          - heading "Officiële ceremonie" [level=3] [ref=e590]
+          - generic [ref=e591]:
+            - button "Officiële ceremonie" [ref=e592] [cursor=pointer]:
+              - generic [ref=e593]: 17:00
+              - generic [ref=e594]:
+                - generic [ref=e595]: Ceremonie bij de cenote · eindigt rond 18:30
+                - generic [ref=e596]: Lees meer ↗
+              - generic [ref=e597]: ↗
+            - button "Intiem familiediner · alleen op uitnodiging" [ref=e598] [cursor=pointer]:
+              - generic [ref=e599]: 20:00
+              - generic [ref=e600]:
+                - generic [ref=e601]: Intiem familiediner · alleen op uitnodiging
+                - generic [ref=e602]: Lees meer ↗
+              - generic [ref=e603]: ↗
+          - generic [ref=e604]: CEREMONIE
+        - article [ref=e605]:
+          - generic [ref=e606]:
+            - generic [ref=e607]: ZAT
+            - generic [ref=e608]: 1 mei
+          - heading "Viering & feest" [level=3] [ref=e610]
+          - button "Diner & dansen" [ref=e612] [cursor=pointer]:
+            - generic [ref=e613]: Vanaf 17:00
+            - generic [ref=e614]:
+              - generic [ref=e615]: Diner & dansen
+              - generic [ref=e616]: Lees meer ↗
+            - generic [ref=e617]: ↗
+          - generic [ref=e618]: FEEST
+        - article [ref=e619]:
+          - generic [ref=e620]:
+            - generic [ref=e621]: ZON
+            - generic [ref=e622]: 2 mei
+          - heading "Hersteldag" [level=3] [ref=e624]
+          - button "Geen geplande activiteit · tip voor het centrum" [ref=e626] [cursor=pointer]:
+            - generic [ref=e628]:
+              - generic [ref=e629]: Geen geplande activiteit · tip voor het centrum
+              - generic [ref=e630]: Lees meer ↗
+            - generic [ref=e631]: ↗
+          - generic [ref=e632]: OPTIONEEL
+        - article [ref=e633]:
+          - generic [ref=e634]:
+            - generic [ref=e635]: MA
+            - generic [ref=e636]: 3 mei
+          - heading "Chichén Itzá" [level=3] [ref=e638]
+          - button "Chichén Itzá" [ref=e640] [cursor=pointer]:
+            - generic [ref=e641]: Dagtrip
+            - generic [ref=e642]:
+              - generic [ref=e643]: Chichén Itzá
+              - generic [ref=e644]: Lees meer ↗
+            - generic [ref=e645]: ↗
+          - generic [ref=e646]: OPTIONEEL
+        - article [ref=e647]:
+          - generic [ref=e648]:
+            - generic [ref=e649]: DIE
+            - generic [ref=e650]: 4 mei
+          - heading "Xcaret" [level=3] [ref=e652]
+          - button "Xcaret" [ref=e654] [cursor=pointer]:
+            - generic [ref=e655]: Middag / avond
+            - generic [ref=e656]:
+              - generic [ref=e657]: Xcaret
+              - generic [ref=e658]: Lees meer ↗
+            - generic [ref=e659]: ↗
+          - generic [ref=e660]: OPTIONEEL
+      - generic [ref=e662]:
+        - generic [ref=e663]: Buiten het plan · verborgen parel
+        - heading "Holbox-eiland" [level=3] [ref=e664]
+        - paragraph [ref=e665]: Een persoonlijke tip voor wie langer blijft; dit maakt geen deel uit van de officiële trouwplanning.
+        - paragraph [ref=e666]: Meer tips voor Mexico als je langer blijft? Neem contact op met een van ons.
+        - button "Lees meer ↗" [ref=e667] [cursor=pointer]
+    - generic [ref=e243]:
+      - generic [ref=e244]:
+        - generic [ref=e245]: Hoofdstuk Drie · Logistiek
+        - heading [level=2] [ref=e668]:
+          - text: Alles wat je moet
+          - emphasis [ref=e247]: inpakken
+          - text: .
+      - generic [ref=e248]:
+        - generic [ref=e249]:
+          - generic [ref=e250]: 01 — Waar te verblijven
+          - heading "Regel je eigen accommodatie" [level=3] [ref=e669]
+          - paragraph [ref=e252]: Wij voorzien geen hotel, dus regel zelf je accommodatie. We hebben enkele suggesties toegevoegd om je te helpen kiezen.
+          - button "Bekijk drie hotelsuggesties →" [ref=e670] [cursor=pointer]
+        - generic [ref=e254]:
+          - generic: linnen
+          - generic [ref=e255]: 02 — Dresscode
+          - heading "Strand-formeel." [level=3] [ref=e671]
+          - paragraph [ref=e257]:
+            - text: Denk aan vloeiend, ademend, ongedwongen. Linnen pakken, lange jurken, iets waar je in kunt dansen.
+            - strong [ref=e258]: Neem zwemkleding mee voor de ceremoniedag bij de cenote.
+          - generic [ref=e259]:
+            - generic [ref=e672]: Linnen
+            - generic [ref=e673]: Vloeiend
+            - generic [ref=e674]: Ademend
+            - generic [ref=e675]: Geen hakken in zand
+            - generic [ref=e676]: Zwemkleding vrijdag
+      - generic [ref=e265]:
+        - heading "Goede vragen" [level=3] [ref=e677]
+        - generic [ref=e267]:
+          - generic [ref=e678]:
+            - button "In welke taal is de ceremonie? +" [ref=e679] [cursor=pointer]:
+              - generic [ref=e680]: In welke taal is de ceremonie?
+              - generic [ref=e681]: +
+            - generic: De ceremonie is in het Spaans, maar we geven een korte uitleg in het Engels.
+          - generic [ref=e683]:
+            - button "Mag ik iemand meebrengen? +" [ref=e684] [cursor=pointer]:
+              - generic [ref=e685]: Mag ik iemand meebrengen?
+              - generic [ref=e686]: +
+            - generic: "Voor een plus-one: zoek de naam in de RSVP door de eerste drie letters van de voornaam in te typen. Als de naam niet verschijnt, neem dan rechtstreeks contact op met Mariana of Cedric."
+          - generic [ref=e688]:
+            - button "Zijn kinderen welkom? +" [ref=e689] [cursor=pointer]:
+              - generic [ref=e690]: Zijn kinderen welkom?
+              - generic [ref=e691]: +
+            - generic: Het is een weekend voor volwassenen, maar laat het weten als je met kleintjes reist — we vinden samen een oplossing.
+          - generic [ref=e693]:
+            - button "Wat gebeurt er bij de cenote? +" [ref=e694] [cursor=pointer]:
+              - generic [ref=e695]: Wat gebeurt er bij de cenote?
+              - generic [ref=e696]: +
+            - generic: De ceremonie op vrijdag is om 17:00 bij de cenote. Daarna kun je zwemmen, dus neem zwemkleding en een kleine handdoek mee.
+          - generic [ref=e698]:
+            - button "Dieetwensen? +" [ref=e699] [cursor=pointer]:
+              - generic [ref=e700]: Dieetwensen?
+              - generic [ref=e701]: +
+            - generic: Geef het aan op het RSVP-formulier — we zorgen dat iedereen tevreden eet.
+          - generic [ref=e703]:
+            - button "Waar verblijf ik? +" [ref=e704] [cursor=pointer]:
+              - generic [ref=e705]: Waar verblijf ik?
+              - generic [ref=e706]: +
+            - generic [ref=e707]:
+              - text: Het koppel verblijft van woensdag 28 april tot woensdag 5 mei in Vidanta. Je bent welkom om in hetzelfde hotel te verblijven of
+              - link "Bekijk hotelsuggesties ↗" [ref=e708] [cursor=pointer]:
+                - /url: /hotels
+              - text: Het koppel voorziet geen accommodatie.
+    - generic [ref=e299]:
+      - generic [ref=e300]:
+        - generic [ref=e301]: Hoofdstuk Vier · Jouw plek
+        - heading [level=2] [ref=e709]:
+          - text: Graag
+          - emphasis [ref=e303]: RSVP
+          - text: voor 1 oktober 2026.
+      - generic [ref=e710]:
+        - generic [ref=e711]:
+          - generic [ref=e712]: Al geregistreerd? Zoek je naam
+          - textbox "Al geregistreerd? Zoek je naam" [ref=e713]:
+            - /placeholder: Typ de eerste 3 letters van je naam
+          - generic [ref=e714]: Namen verschijnen nadat je de eerste drie letters hebt getypt.
+        - generic [ref=e715]:
+          - generic [ref=e716]: Volledige naam *
+          - textbox "Volledige naam *" [ref=e717]
+        - generic [ref=e718]:
+          - generic [ref=e719]: E-mail *
+          - textbox "E-mail *" [ref=e720]
+        - generic [ref=e721]:
+          - generic [ref=e722]: WhatsApp-nummer
+          - textbox "WhatsApp-nummer" [ref=e723]:
+            - /placeholder: +52 …
+        - generic [ref=e724]:
+          - generic [ref=e725]: Kom je? *
+          - group "Kom je? *" [ref=e726]:
+            - button "Met plezier erbij" [ref=e727] [cursor=pointer]
+            - button "Helaas, kan niet" [ref=e728] [cursor=pointer]
+        - generic [ref=e729]:
+          - generic [ref=e730]: Naam partner (indien van toepassing)
+          - textbox "Naam partner (indien van toepassing)" [ref=e731]
+        - generic [ref=e732]:
+          - generic [ref=e733]: Songverzoek 🎵
+          - textbox "Songverzoek 🎵" [ref=e734]:
+            - /placeholder: Waar krijgen we jou mee op de dansvloer?
+        - generic [ref=e735]:
+          - generic [ref=e736]: Dieetwensen
+          - textbox "Dieetwensen" [ref=e737]:
+            - /placeholder: Veg, glutenvrij, allergieën…
+        - generic [ref=e738]:
+          - generic [ref=e739]: Notities voor ons
+          - textbox "Notities voor ons" [ref=e740]:
+            - /placeholder: Alles wat we moeten weten.
+        - generic [ref=e741]:
+          - generic [ref=e742]: Optionele activiteiten
+          - generic [ref=e743]:
+            - generic [ref=e744]:
+              - generic [ref=e745]: Donderdag · Cozumel-icebreaker
+              - group "Donderdag · Cozumel-icebreaker" [ref=e746]:
+                - button "Ja" [ref=e747] [cursor=pointer]
+                - button "Nee" [ref=e748] [cursor=pointer]
+                - button "Misschien" [ref=e749] [cursor=pointer]
+            - generic [ref=e750]:
+              - generic [ref=e751]: Maandag · Chichén Itzá
+              - group "Maandag · Chichén Itzá" [ref=e752]:
+                - button "Ja" [ref=e753] [cursor=pointer]
+                - button "Nee" [ref=e754] [cursor=pointer]
+                - button "Misschien" [ref=e755] [cursor=pointer]
+            - generic [ref=e756]:
+              - generic [ref=e757]: Dinsdag · Xcaret
+              - group "Dinsdag · Xcaret" [ref=e758]:
+                - button "Ja" [ref=e759] [cursor=pointer]
+                - button "Nee" [ref=e760] [cursor=pointer]
+                - button "Misschien" [ref=e761] [cursor=pointer]
+        - generic [ref=e762]:
+          - generic [ref=e763]: Instapkaart · nr. 0001
+          - button "Verstuur mijn RSVP ✈" [disabled] [ref=e764]
+        - status
+    - generic [ref=e361]:
+      - generic [ref=e362]: M × C · MMXXVII
+      - generic [ref=e363]: Tot in Playa del Carmen.
+      - generic [ref=e364]: Met liefde gemaakt · Niet overdraagbaar

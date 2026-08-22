@@ -1,0 +1,2 @@
+[   16115ms] ReferenceError: navigateTo is not defined
+    at HTMLButtonElement.<anonymous> (http://127.0.0.1:8787/app.js:669:44)

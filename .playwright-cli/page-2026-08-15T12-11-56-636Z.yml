@@ -1,0 +1,70 @@
+- generic [active] [ref=e1]:
+  - navigation "Primary navigation" [ref=e2]:
+    - link "M & C" [ref=e3] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e4]:
+      - link "Weekend" [ref=e5] [cursor=pointer]:
+        - /url: "#weekend"
+      - link "Details" [ref=e6] [cursor=pointer]:
+        - /url: "#details"
+      - link "RSVP ✦" [ref=e7] [cursor=pointer]:
+        - /url: "#rsvp"
+  - group "Language" [ref=e8]:
+    - button "English" [ref=e9] [cursor=pointer]
+    - button "Español" [ref=e17] [cursor=pointer]
+    - button "Nederlands" [ref=e23] [cursor=pointer]
+  - button "Play ocean" [ref=e28] [cursor=pointer]
+  - main [ref=e34]:
+    - main [ref=e35]:
+      - link "← Back to the invitation" [ref=e36] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e37]: Where to stay
+      - heading "Three ways to make yourself at home." [level=1] [ref=e38]
+      - paragraph [ref=e39]: The couple will stay at Vidanta from Wednesday, April 28 until Wednesday, May 5. Feel free to stay there too, or choose a base in Playa del Carmen that fits your trip.
+      - generic [ref=e40]:
+        - article [ref=e41]:
+          - generic [ref=e42]: Budget
+          - heading "Hotel Kinbe" [level=2] [ref=e43]
+          - paragraph [ref=e44]: A small, central option close to the beach and Quinta Avenida, ideal if you want to spend more time out exploring.
+          - link "Visit the official site ↗" [ref=e45] [cursor=pointer]:
+            - /url: https://www.kinbe.com/
+        - article [ref=e46]:
+          - generic [ref=e47]: Mid-market
+          - heading "The Fives Downtown" [level=2] [ref=e48]
+          - paragraph [ref=e49]: A stylish option in the centre of Playa del Carmen, with residence-style rooms, a rooftop, and easy access to restaurants and shops.
+          - link "Visit the official site ↗" [ref=e50] [cursor=pointer]:
+            - /url: https://www.thefiveshotels.com/the-fives-downtown-hotel--residences.html
+        - article [ref=e51]:
+          - generic [ref=e52]: High-end · couple’s hotel
+          - heading "VidantaWorld Riviera Maya" [level=2] [ref=e53]
+          - paragraph [ref=e54]: The couple’s base for the week, with a resort setting and the simplest option for anyone who wants to stay near them.
+          - link "Visit the official site ↗" [ref=e55] [cursor=pointer]:
+            - /url: https://vidantaworld.com/en
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - heading "Other options" [level=2] [ref=e58]
+          - paragraph [ref=e59]: A few alternatives from the map, including three higher-end resort options and one central budget hotel.
+        - article [ref=e60]:
+          - generic [ref=e61]: High-end alternative
+          - heading "Petit Lafitte Hotel" [level=3] [ref=e62]
+          - paragraph [ref=e63]: A relaxed beachfront stay north of Playa del Carmen.
+          - link "Open in Google Maps ↗" [ref=e64] [cursor=pointer]:
+            - /url: https://maps.app.goo.gl/zUh9Qsp4uTmx4pgt8?g_st=ic
+        - article [ref=e65]:
+          - generic [ref=e66]: High-end alternative
+          - heading "Occidental at Xcaret Destination" [level=3] [ref=e67]
+          - paragraph [ref=e68]: A resort option beside Xcaret with an all-in destination feel.
+          - link "Open in Google Maps ↗" [ref=e69] [cursor=pointer]:
+            - /url: https://maps.app.goo.gl/fuVHEJJsJKxBwCUYA?g_st=ic
+        - article [ref=e70]:
+          - generic [ref=e71]: High-end alternative
+          - heading "Sandos Caracol Nature Resort & Water Park" [level=3] [ref=e72]
+          - paragraph [ref=e73]: A large resort with nature, pools, and water-park facilities.
+          - link "Open in Google Maps ↗" [ref=e74] [cursor=pointer]:
+            - /url: https://www.google.com/maps?q=Sandos+Caracol+Nature+Resort+%26+Water+Park,+Cancun+-+Chetumal+km+295,+77710+Playa+del+Carmen,+Q.R.&ftid=0x8f4e5d1373869c1f:0x73c6152510886982&entry=gps
+        - article [ref=e75]:
+          - generic [ref=e76]: Budget alternative
+          - heading "HM Playa del Carmen" [level=3] [ref=e77]
+          - paragraph [ref=e78]: A central, practical base close to Playa del Carmen’s restaurants and shops.
+          - link "Open in Google Maps ↗" [ref=e79] [cursor=pointer]:
+            - /url: https://maps.app.goo.gl/XxtDbHgTwXCtBd5b9?g_st=ic

@@ -1,0 +1,24 @@
+- generic [active]:
+  - navigation "Primary navigation" [ref=f9e1]:
+    - link "M & C" [ref=f9e2] [cursor=pointer]:
+      - /url: ./
+    - generic [ref=f9e3]:
+      - link "Weekend" [ref=f9e4] [cursor=pointer]:
+        - /url: "#weekend"
+      - link "Details" [ref=f9e5] [cursor=pointer]:
+        - /url: "#details"
+      - link "RSVP ✦" [ref=f9e6] [cursor=pointer]:
+        - /url: "#rsvp"
+  - group "Language" [ref=f9e7]:
+    - button "English" [ref=f9e8] [cursor=pointer]
+    - button "Español" [ref=f9e16] [cursor=pointer]
+    - button "Nederlands" [ref=f9e22] [cursor=pointer]
+  - button "Play ocean" [ref=f9e27] [cursor=pointer]
+  - main
+  - generic [ref=f9e33]:
+    - button "Share this app" [ref=f9e34] [cursor=pointer]
+    - link "Open AppDeploy in the ChatGPT app store" [ref=f9e41] [cursor=pointer]:
+      - /url: https://chatgpt.com/apps/appdeploy/asdk_app_6956e6ff740481919946ceae8e5d6304
+    - link "Go to AppDeploy website" [ref=f9e44] [cursor=pointer]:
+      - /url: https://appdeploy.ai?ref=overlay&from_app=mariana-cedric-wedding-1dcaeh
+    - button "Close overlay" [ref=f9e50] [cursor=pointer]

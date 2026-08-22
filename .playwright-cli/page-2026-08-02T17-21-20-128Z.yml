@@ -1,0 +1,17 @@
+- generic [active]:
+  - navigation "Primary navigation" [ref=f8e1]:
+    - link "M & C" [ref=f8e2] [cursor=pointer]:
+      - /url: ./
+    - generic [ref=f8e3]:
+      - link "Weekend" [ref=f8e4] [cursor=pointer]:
+        - /url: "#weekend"
+      - link "Details" [ref=f8e5] [cursor=pointer]:
+        - /url: "#details"
+      - link "RSVP ✦" [ref=f8e6] [cursor=pointer]:
+        - /url: "#rsvp"
+  - group "Language" [ref=f8e7]:
+    - button "English" [ref=f8e8] [cursor=pointer]
+    - button "Español" [ref=f8e16] [cursor=pointer]
+    - button "Nederlands" [ref=f8e22] [cursor=pointer]
+  - button "Play ocean" [ref=f8e27] [cursor=pointer]
+  - main

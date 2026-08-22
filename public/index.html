@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <base href="/" />
+  <title>Mariana & Cedric · Playa del Carmen · May 1, 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css?v=planner-directory-20260816" />
+</head>
+<body>
+
+<!-- Paper grain overlay -->
+<svg class="paper-texture" aria-hidden="true" focusable="false">
+  <filter id="paper-noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" />
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.6 0" />
+  </filter>
+  <rect width="100%" height="100%" filter="url(#paper-noise)" />
+</svg>
+
+<nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+  <a href="/" class="nav-brand">M <span>&amp;</span> C</a>
+  <div class="nav-links" id="navLinks">
+    <a href="#weekend" data-i18n="nav_weekend">Weekend</a>
+    <a href="#details" data-i18n="nav_details">Details</a>
+    <a href="#rsvp" class="nav-rsvp-link" data-i18n="nav_rsvp">RSVP ✦</a>
+    <a href="/planner" class="planner-link">Private planner</a>
+  </div>
+  <button class="nav-burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="lang-switch" id="langSwitch" role="group" aria-label="Language"></div>
+
+<button class="audio-toggle" id="audioToggle" type="button">
+  <span class="audio-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+  <span id="audioLabel" data-i18n="audio_play">Play ocean</span>
+</button>
+
+<main id="app" aria-live="polite"></main>
+
+<!-- Guest landing page template -->
+<template id="guest-template">
+  <!-- Hero -->
+  <section class="hero" id="heroSection">
+    <div class="hero-seal" id="heroSeal" aria-hidden="true"></div>
+
+    <div class="hero-kicker">
+      <span class="kdot"></span>
+      <span data-i18n="hero_kicker_1">Boarding pass · Personal invitation</span>
+      <span class="kdash"></span>
+      <span class="k2" data-i18n="hero_kicker_2">Welcome aboard</span>
+    </div>
+
+    <h1 class="hero-name">
+      <span>Mariana</span>
+      <em id="heroAmp">&amp;</em>
+      <span class="hero-cedric">Cedric</span>
+    </h1>
+
+    <div class="hero-route">
+      <span class="kdot"></span>
+      <span data-i18n="hero_route_1">From Irapuato</span>
+      <span class="kdash"></span>
+      <span data-i18n="hero_route_2">and Wevelgem</span>
+      <span class="kdash"></span>
+      <span data-i18n="hero_route_3">to the rest of the world</span>
+      <span class="kdash"></span>
+      <strong class="accent-text" data-i18n="hero_route_destination">Playa del Carmen · 01.05.27</strong>
+      <span class="kdot"></span>
+    </div>
+
+    <div class="hero-photos" id="heroPhotos" aria-hidden="true">
+      <figure class="polaroid pol-main">
+        <div class="pol-photo" style="background-image:url('/assets/balloons.png')"></div>
+        <div class="pol-tape"></div>
+        <figcaption class="pol-cap" data-i18n="hero_polaroid_teotihuacan">TEOTIHUACÁN · 05:42 AM</figcaption>
+      </figure>
+      <figure class="polaroid pol-sm">
+        <div class="pol-photo" style="background-image:url('/assets/desert.png')"></div>
+        <div class="pol-tape pol-tape-r"></div>
+        <figcaption class="pol-cap" data-i18n="hero_polaroid_dubai">DUBAI · RED DUNES</figcaption>
+      </figure>
+      <div class="passport-stamp ps-hero" id="heroPassport">
+        <div class="pst" data-i18n="hero_stamp_text">ARRIVING</div>
+        <div class="pss" data-i18n="hero_stamp_sub">MAY 2027</div>
+        <div class="psd" aria-hidden="true"><span></span><span></span><span></span></div>
+      </div>
+    </div>
+
+    <div class="countdown-board">
+      <div class="cdb-label" data-i18n="hero_countdown_label">Countdown · celebration</div>
+      <div class="cdb-cells">
+        <div class="cdb-cell"><span class="cdb-n" id="cdDays">000</span><span class="cdb-u" data-i18n="hero_cd_days">Days</span></div>
+        <div class="cdb-cell"><span class="cdb-n" id="cdHours">00</span><span class="cdb-u" data-i18n="hero_cd_hours">Hours</span></div>
+        <div class="cdb-cell"><span class="cdb-n" id="cdMinutes">00</span><span class="cdb-u" data-i18n="hero_cd_minutes">Minutes</span></div>
+        <div class="cdb-cell">
+          <span class="cdb-n" id="cdSeconds">00</span>
+          <span class="cdb-u"><span data-i18n="hero_cd_seconds">Seconds</span><span class="cd-blink" aria-hidden="true"></span></span>
+        </div>
+        <div class="cdb-info">
+          <div class="cdb-save" data-i18n="hero_savedate">Save the date</div>
+          <div class="cdb-date" data-i18n="hero_date_full">Friday, April 30 &amp; Saturday, May 1, 2027</div>
+          <div class="cdb-where" data-i18n="hero_where">Blue Venado · Playa del Carmen</div>
+        </div>
+      </div>
+    </div>
+
+    <p class="scroll-hint" aria-hidden="true" data-i18n="hero_scroll_hint">Scroll for the full story ↓</p>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+
+  <!-- Story -->
+  <section class="story-section">
+    <div class="story-grid">
+      <div class="story-copy reveal">
+        <div class="section-kicker" data-i18n="story_chapter">Chapter One · Mexico City</div>
+        <h2 class="section-title">
+          <span data-i18n="story_title_a">A </span><em class="accent-text" data-i18n="story_title_b">Le Wagon</em><span data-i18n="story_title_c"> love story.</span>
+        </h2>
+        <p class="body-text ink-soft" data-i18n="story_p1"></p>
+        <p class="body-text ink-soft" data-i18n="story_p2"></p>
+        <div class="story-loc">
+          <span>✦</span><span data-i18n="story_stamp_location">Riviera Maya, Quintana Roo</span><span>✦</span>
+        </div>
+      </div>
+      <div class="story-collage reveal-delay" aria-hidden="true">
+        <figure class="polaroid sc-1"><div class="pol-photo" style="background-image:url('/assets/mexico.png')"></div><div class="pol-tape"></div><figcaption class="pol-cap" data-i18n="story_polaroid_gto">GUANAJUATO</figcaption></figure>
+        <figure class="polaroid sc-2"><div class="pol-photo pol-tall" style="background-image:url('/assets/beach.png')"></div><figcaption class="pol-cap" data-i18n="story_polaroid_pe">PUERTO ESCONDIDO</figcaption></figure>
+        <figure class="polaroid sc-3"><div class="pol-photo" style="background-image:url('/assets/vietnam.png')"></div><div class="pol-tape pol-tape-r"></div><figcaption class="pol-cap" data-i18n="story_polaroid_nb">NINH BÌNH</figcaption></figure>
+        <div class="passport-stamp ps-story">
+          <div class="pst" data-i18n="story_stamp">EST. 2024</div>
+          <div class="pss" data-i18n="story_stamp_sub">MÉXICO</div>
+          <div class="psd"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Weekend -->
+  <section id="weekend" class="weekend-section">
+    <div class="section-top reveal">
+      <div>
+        <div class="section-kicker" data-i18n="weekend_chapter">Chapter Two · Six days</div>
+        <h2 class="section-title">
+          <span data-i18n="weekend_title_a">The </span><em class="accent-text" data-i18n="weekend_title_b">weekend</em><span data-i18n="weekend_title_c"> itinerary</span>
+        </h2>
+      </div>
+      <div class="weekend-where">
+        <div data-i18n="weekend_range">Apr 29 — May 4</div>
+        <div data-i18n="weekend_city">Riviera Maya, QR</div>
+      </div>
+    </div>
+    <div class="day-cards" id="dayCards"></div>
+    <div class="holbox-feature" id="holboxFeature">
+      <div class="holbox-feature-image" style="background-image:url('/assets/holbox.png')"></div>
+      <div class="holbox-feature-copy">
+        <div class="section-kicker" data-i18n="gem_not_planned">Outside the plan · hidden gem</div>
+        <h3>Holbox</h3>
+        <p data-i18n="gem_not_planned_desc">A personal suggestion for anyone extending their stay — this is not part of the official wedding planning.</p>
+        <p class="holbox-feature-contact" data-i18n="gem_contact_desc">Want more tips for Mexico if you have extra time? Contact either one of us.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Details -->
+  <section id="details" class="details-section">
+    <div class="reveal">
+      <div class="section-kicker" data-i18n="details_chapter">Chapter Three · Logistics</div>
+      <h2 class="section-title">
+        <span data-i18n="details_title_a">Everything you need to </span><em class="accent-text" data-i18n="details_title_b">pack</em><span data-i18n="details_title_c">.</span>
+      </h2>
+    </div>
+    <div class="details-grid">
+      <div class="hotel-card reveal">
+        <div class="section-kicker" data-i18n="stay_kicker">01 — Where to stay</div>
+        <h3 class="card-title" data-i18n="stay_name">Vidanta</h3>
+        <p class="body-text ink-soft" data-i18n="stay_desc">No hotel is provided by us, so please arrange your own accommodation. We have included suggestions to help you choose.</p>
+        <button class="ink-btn" type="button" data-hotel-options data-i18n="stay_cta">See three hotel suggestions →</button>
+      </div>
+      <div class="dress-card reveal-delay">
+        <div class="dress-wm" aria-hidden="true" data-i18n="dress_tag_linen">Linen</div>
+        <div class="section-kicker" data-i18n="dress_kicker">02 — Dress code</div>
+        <h3 class="card-title" data-i18n="dress_title">Beach formal.</h3>
+        <p class="body-text"><span data-i18n="dress_desc_a"></span><strong data-i18n="dress_desc_bold"></strong></p>
+        <div class="dress-tags" id="dressTags"></div>
+      </div>
+    </div>
+    <div class="faq-block">
+      <h3 class="faq-heading" data-i18n="faq_title">Good questions</h3>
+      <div class="faq-grid" id="faqGrid"></div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp" class="rsvp-section">
+    <div class="reveal">
+      <div class="section-kicker" data-i18n="rsvp_chapter">Chapter Four · Your seat</div>
+      <h2 class="section-title">
+        <span data-i18n="rsvp_title_a">Please </span><em class="accent-text" data-i18n="rsvp_title_b">RSVP</em><span data-i18n="rsvp_title_c"> by Feb 1, 2027.</span>
+      </h2>
+    </div>
+    <div class="rsvp-card" id="rsvpCard">
+      <div class="rsvp-margin-line" aria-hidden="true"></div>
+      <div id="rsvpInner"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <span class="footer-mono" data-i18n="footer_left">M × C · MMXXVII</span>
+    <span class="footer-serif" data-i18n="footer_center">See you in Playa del Carmen.</span>
+    <span class="footer-mono" data-i18n="footer_right">Made with love · Not transferable</span>
+  </footer>
+</template>
+
+<!-- Planner template (private — editable invitee directory) -->
+<template id="planner-template">
+  <section class="planner-shell">
+    <aside class="planner-sidebar">
+      <p class="kicker">Private planner</p>
+      <h1>May 1, 2027</h1>
+      <p class="muted">Playa del Carmen wedding workspace for Mariana and Cedric.</p>
+      <div class="countdown">
+        <strong data-days-left>0</strong>
+        <span>days left</span>
+      </div>
+      <div class="stats-grid">
+        <div><strong data-progress>0%</strong><span>tasks done</span></div>
+        <div><strong data-rsvp-count>0</strong><span>confirmed RSVPs</span></div>
+        <div><strong data-party-count>0</strong><span>confirmed guests</span></div>
+      </div>
+      <div class="planner-actions">
+        <a class="primary-action" href="/">Open guest invite</a>
+        <button class="quiet-button" type="button" data-copy-link>Copy invite link</button>
+      </div>
+    </aside>
+    <section class="planner-workspace">
+      <div class="planner-top">
+        <div>
+          <p class="kicker">Checklist</p>
+          <h2>Everything to do</h2>
+        </div>
+        <div class="task-filters" role="group" aria-label="Task filters">
+          <button type="button" class="active" data-filter="all">All</button>
+          <button type="button" data-filter="open">Open</button>
+          <button type="button" data-filter="done">Done</button>
+        </div>
+      </div>
+      <div class="task-board" data-task-board></div>
+      <div class="planner-top invitee-top">
+        <div>
+          <p class="kicker">Guest directory</p>
+          <h2>Everyone invited</h2>
+          <p class="planner-section-note">Edit a name here and save it. RSVP status is based on submitted responses.</p>
+        </div>
+        <button class="primary-action" type="button" data-add-invitee>Add invitee</button>
+      </div>
+      <div class="invitee-toolbar">
+        <label class="invitee-search-wrap">
+          <span class="sr-only">Search invitees</span>
+          <input class="invitee-search" type="search" placeholder="Search invitees" aria-label="Search invitees" data-invitee-search />
+        </label>
+        <div class="task-filters" role="group" aria-label="Invitee filters">
+          <button type="button" class="active" data-invitee-filter="all">All</button>
+          <button type="button" data-invitee-filter="confirmed">Confirmed</button>
+          <button type="button" data-invitee-filter="awaiting">Awaiting RSVP</button>
+          <button type="button" data-invitee-filter="declined">Declined</button>
+        </div>
+      </div>
+      <div class="invitee-table" data-invitee-table></div>
+      <div class="planner-top rsvp-top">
+        <div>
+          <p class="kicker">Guest responses</p>
+          <h2>Confirmed guest list</h2>
+          <p class="planner-section-note">Edit any submitted answer here. Scroll horizontally to see every RSVP field, including optional activity choices.</p>
+          <button class="primary-action rsvp-add-person" type="button" data-add-rsvp>Add person</button>
+        </div>
+      </div>
+      <div class="rsvp-table" data-rsvp-table></div>
+      <div class="planner-top rsvp-declined-top">
+        <div>
+          <p class="kicker">Guest responses</p>
+          <h2>Not attending</h2>
+          <p class="planner-section-note">These RSVP submissions are marked as not attending. Change Attendance to move a response back to Confirmed guest list.</p>
+        </div>
+      </div>
+      <div class="rsvp-table" data-rsvp-declined-table></div>
+    </section>
+  </section>
+</template>
+
+<script src="./app.js?v=planner-directory-20260816" type="module"></script>
+</body>
+</html>

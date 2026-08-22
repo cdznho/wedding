@@ -1,0 +1,342 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - link "Private planner" [ref=e5] [cursor=pointer]:
+        - /url: /planner
+      - heading "Budget mapper" [level=1] [ref=e6]
+      - paragraph [ref=e7]: Adjust attendance, remove lines, or add your own costs. Totals update immediately.
+    - generic [ref=e8]:
+      - generic [ref=e9]: Actual Gold quote
+      - strong [ref=e10]: $345,535 MXN
+  - region "Budget controls" [ref=e11]:
+    - generic [ref=e12]:
+      - generic [ref=e13]: People coming
+      - spinbutton "People coming" [ref=e14]: "132"
+    - generic [ref=e15]:
+      - generic [ref=e16]: Package
+      - combobox "Package" [ref=e17]:
+        - option "Gold" [selected]
+        - option "Silver"
+        - option "Platinum"
+    - generic [ref=e18]:
+      - generic [ref=e19]: FX MXN/USD
+      - spinbutton "FX MXN/USD" [ref=e20]: "18.5"
+    - generic [ref=e21]:
+      - generic [ref=e22]: Contingency
+      - spinbutton "Contingency" [ref=e23]: "7.5"
+    - generic [ref=e24]:
+      - generic [ref=e25]: Budget cap
+      - spinbutton "Budget cap" [ref=e26]: "750000"
+  - region "Detailed inputs" [ref=e27]:
+    - generic [ref=e28]:
+      - generic [ref=e29]: Friday welcome guests
+      - spinbutton "Friday welcome guests" [ref=e30]: "100"
+    - generic [ref=e31]:
+      - generic [ref=e32]: Cenote ceremony guests
+      - spinbutton "Cenote ceremony guests" [ref=e33]: "40"
+    - generic [ref=e34]:
+      - generic [ref=e35]: Extra reception hours
+      - spinbutton "Extra reception hours" [ref=e36]: "0"
+    - generic [ref=e37]:
+      - generic [ref=e38]: Deposit paid USD
+      - spinbutton "Deposit paid USD" [ref=e39]: "5000"
+  - region "Budget summary" [ref=e40]:
+    - article [ref=e41]:
+      - text: Grand total
+      - strong [ref=e42]: MX$786,923
+    - article [ref=e43]:
+      - text: Remaining after deposit
+      - strong [ref=e44]: MX$694,423
+    - article [ref=e45]:
+      - text: Cost per guest
+      - strong [ref=e46]: MX$5,962
+    - article [ref=e47]:
+      - text: Budget headroom
+      - strong [ref=e48]: "-MX$36,923"
+  - generic [ref=e49]:
+    - generic [ref=e50]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - heading "Cost lines" [level=2] [ref=e53]
+          - paragraph [ref=e54]: Uncheck a row to exclude it, or remove it from this scenario.
+        - button "Restore defaults" [ref=e55] [cursor=pointer]
+      - table [ref=e57]:
+        - rowgroup [ref=e58]:
+          - row "Use Cost Category Calculation Amount" [ref=e59]:
+            - columnheader "Use" [ref=e60]
+            - columnheader "Cost" [ref=e61]
+            - columnheader "Category" [ref=e62]
+            - columnheader "Calculation" [ref=e63]
+            - columnheader "Amount" [ref=e64]
+            - columnheader [ref=e65]
+        - rowgroup [ref=e66]:
+          - row "Use DJ 7 hours DJ 7 hours Gold PDF add-on. Venue Fixed MX$30,000 Remove DJ 7 hours" [ref=e67]:
+            - cell "Use DJ 7 hours" [ref=e68]:
+              - checkbox "Use DJ 7 hours" [checked] [ref=e69]
+            - cell "DJ 7 hours Gold PDF add-on." [ref=e70]:
+              - text: DJ 7 hours
+              - generic [ref=e71]: Gold PDF add-on.
+            - cell "Venue" [ref=e72]:
+              - generic [ref=e73]: Venue
+            - cell "Fixed" [ref=e74]
+            - cell "MX$30,000" [ref=e75]
+            - cell "Remove DJ 7 hours" [ref=e76]:
+              - button "Remove DJ 7 hours" [ref=e77] [cursor=pointer]: x
+          - 'row "Use Ceremony and cocktail sound Ceremony and cocktail sound 2 hours: speaker, mixer, microphone. Venue Fixed MX$4,000 Remove Ceremony and cocktail sound" [ref=e78]':
+            - cell "Use Ceremony and cocktail sound" [ref=e79]:
+              - checkbox "Use Ceremony and cocktail sound" [checked] [ref=e80]
+            - 'cell "Ceremony and cocktail sound 2 hours: speaker, mixer, microphone." [ref=e81]':
+              - text: Ceremony and cocktail sound
+              - generic [ref=e82]: "2 hours: speaker, mixer, microphone."
+            - cell "Venue" [ref=e83]:
+              - generic [ref=e84]: Venue
+            - cell "Fixed" [ref=e85]
+            - cell "MX$4,000" [ref=e86]
+            - cell "Remove Ceremony and cocktail sound" [ref=e87]:
+              - button "Remove Ceremony and cocktail sound" [ref=e88] [cursor=pointer]: x
+          - row "Use Cortina de luces Cortina de luces Reception light curtain. Venue Fixed MX$11,100 Remove Cortina de luces" [ref=e89]:
+            - cell "Use Cortina de luces" [ref=e90]:
+              - checkbox "Use Cortina de luces" [checked] [ref=e91]
+            - cell "Cortina de luces Reception light curtain." [ref=e92]:
+              - text: Cortina de luces
+              - generic [ref=e93]: Reception light curtain.
+            - cell "Venue" [ref=e94]:
+              - generic [ref=e95]: Venue
+            - cell "Fixed" [ref=e96]
+            - cell "MX$11,100" [ref=e97]
+            - cell "Remove Cortina de luces" [ref=e98]:
+              - button "Remove Cortina de luces" [ref=e99] [cursor=pointer]: x
+          - row "Use Extra reception hours Extra reception hours 10,000 MXN per hour. Venue MX$10,000 x extra hours MX$0 Remove Extra reception hours" [ref=e100]:
+            - cell "Use Extra reception hours" [ref=e101]:
+              - checkbox "Use Extra reception hours" [checked] [ref=e102]
+            - cell "Extra reception hours 10,000 MXN per hour." [ref=e103]:
+              - text: Extra reception hours
+              - generic [ref=e104]: 10,000 MXN per hour.
+            - cell "Venue" [ref=e105]:
+              - generic [ref=e106]: Venue
+            - cell "MX$10,000 x extra hours" [ref=e107]
+            - cell "MX$0" [ref=e108]
+            - cell "Remove Extra reception hours" [ref=e109]:
+              - button "Remove Extra reception hours" [ref=e110] [cursor=pointer]: x
+          - 'row "Use Friday welcome / boat event Friday welcome / boat event Tracker budget: 30,000 MXN for 100 guests. Guest experience MX$300 x Friday guests MX$30,000 Remove Friday welcome / boat event" [ref=e111]':
+            - cell "Use Friday welcome / boat event" [ref=e112]:
+              - checkbox "Use Friday welcome / boat event" [checked] [ref=e113]
+            - 'cell "Friday welcome / boat event Tracker budget: 30,000 MXN for 100 guests." [ref=e114]':
+              - text: Friday welcome / boat event
+              - generic [ref=e115]: "Tracker budget: 30,000 MXN for 100 guests."
+            - cell "Guest experience" [ref=e116]:
+              - generic [ref=e117]: Guest experience
+            - cell "MX$300 x Friday guests" [ref=e118]
+            - cell "MX$30,000" [ref=e119]
+            - cell "Remove Friday welcome / boat event" [ref=e120]:
+              - button "Remove Friday welcome / boat event" [ref=e121] [cursor=pointer]: x
+          - row "Use Cenote Maya ritual Cenote Maya ritual 1,600 USD base, then 100 MXN per person over 30. Ceremony $1,600 x FX + extras MX$30,600 Remove Cenote Maya ritual" [ref=e122]:
+            - cell "Use Cenote Maya ritual" [ref=e123]:
+              - checkbox "Use Cenote Maya ritual" [checked] [ref=e124]
+            - cell "Cenote Maya ritual 1,600 USD base, then 100 MXN per person over 30." [ref=e125]:
+              - text: Cenote Maya ritual
+              - generic [ref=e126]: 1,600 USD base, then 100 MXN per person over 30.
+            - cell "Ceremony" [ref=e127]:
+              - generic [ref=e128]: Ceremony
+            - cell "$1,600 x FX + extras" [ref=e129]
+            - cell "MX$30,600" [ref=e130]
+            - cell "Remove Cenote Maya ritual" [ref=e131]:
+              - button "Remove Cenote Maya ritual" [ref=e132] [cursor=pointer]: x
+          - row "Use Officiant and legal paperwork Officiant and legal paperwork Symbolic/Maya shaman plus paperwork buffer. Ceremony Fixed MX$10,000 Remove Officiant and legal paperwork" [ref=e133]:
+            - cell "Use Officiant and legal paperwork" [ref=e134]:
+              - checkbox "Use Officiant and legal paperwork" [checked] [ref=e135]
+            - cell "Officiant and legal paperwork Symbolic/Maya shaman plus paperwork buffer." [ref=e136]:
+              - text: Officiant and legal paperwork
+              - generic [ref=e137]: Symbolic/Maya shaman plus paperwork buffer.
+            - cell "Ceremony" [ref=e138]:
+              - generic [ref=e139]: Ceremony
+            - cell "Fixed" [ref=e140]
+            - cell "MX$10,000" [ref=e141]
+            - cell "Remove Officiant and legal paperwork" [ref=e142]:
+              - button "Remove Officiant and legal paperwork" [ref=e143] [cursor=pointer]: x
+          - row "Use Ceremony arch / altar decor Ceremony arch / altar decor Tracker estimate. Ceremony Fixed MX$8,000 Remove Ceremony arch / altar decor" [ref=e144]:
+            - cell "Use Ceremony arch / altar decor" [ref=e145]:
+              - checkbox "Use Ceremony arch / altar decor" [checked] [ref=e146]
+            - cell "Ceremony arch / altar decor Tracker estimate." [ref=e147]:
+              - text: Ceremony arch / altar decor
+              - generic [ref=e148]: Tracker estimate.
+            - cell "Ceremony" [ref=e149]:
+              - generic [ref=e150]: Ceremony
+            - cell "Fixed" [ref=e151]
+            - cell "MX$8,000" [ref=e152]
+            - cell "Remove Ceremony arch / altar decor" [ref=e153]:
+              - button "Remove Ceremony arch / altar decor" [ref=e154] [cursor=pointer]: x
+          - row "Use Photographer Photographer Full-day photographer. Photo and video Fixed MX$35,000 Remove Photographer" [ref=e155]:
+            - cell "Use Photographer" [ref=e156]:
+              - checkbox "Use Photographer" [checked] [ref=e157]
+            - cell "Photographer Full-day photographer." [ref=e158]:
+              - text: Photographer
+              - generic [ref=e159]: Full-day photographer.
+            - cell "Photo and video" [ref=e160]:
+              - generic [ref=e161]: Photo and video
+            - cell "Fixed" [ref=e162]
+            - cell "MX$35,000" [ref=e163]
+            - cell "Remove Photographer" [ref=e164]:
+              - button "Remove Photographer" [ref=e165] [cursor=pointer]: x
+          - row "Use Videographer Videographer Optional drone/video coverage. Photo and video Fixed MX$25,000 Remove Videographer" [ref=e166]:
+            - cell "Use Videographer" [ref=e167]:
+              - checkbox "Use Videographer" [checked] [ref=e168]
+            - cell "Videographer Optional drone/video coverage." [ref=e169]:
+              - text: Videographer
+              - generic [ref=e170]: Optional drone/video coverage.
+            - cell "Photo and video" [ref=e171]:
+              - generic [ref=e172]: Photo and video
+            - cell "Fixed" [ref=e173]
+            - cell "MX$25,000" [ref=e174]
+            - cell "Remove Videographer" [ref=e175]:
+              - button "Remove Videographer" [ref=e176] [cursor=pointer]: x
+          - row "Use Flowers and table styling Flowers and table styling Upgrades, bouquet, ceremony flowers, table styling. Decor Fixed MX$33,000 Remove Flowers and table styling" [ref=e177]:
+            - cell "Use Flowers and table styling" [ref=e178]:
+              - checkbox "Use Flowers and table styling" [checked] [ref=e179]
+            - cell "Flowers and table styling Upgrades, bouquet, ceremony flowers, table styling." [ref=e180]:
+              - text: Flowers and table styling
+              - generic [ref=e181]: Upgrades, bouquet, ceremony flowers, table styling.
+            - cell "Decor" [ref=e182]:
+              - generic [ref=e183]: Decor
+            - cell "Fixed" [ref=e184]
+            - cell "MX$33,000" [ref=e185]
+            - cell "Remove Flowers and table styling" [ref=e186]:
+              - button "Remove Flowers and table styling" [ref=e187] [cursor=pointer]: x
+          - row "Use Cake and midnight snack Cake and midnight snack Cake plus late-night food. Food Fixed MX$18,000 Remove Cake and midnight snack" [ref=e188]:
+            - cell "Use Cake and midnight snack" [ref=e189]:
+              - checkbox "Use Cake and midnight snack" [checked] [ref=e190]
+            - cell "Cake and midnight snack Cake plus late-night food." [ref=e191]:
+              - text: Cake and midnight snack
+              - generic [ref=e192]: Cake plus late-night food.
+            - cell "Food" [ref=e193]:
+              - generic [ref=e194]: Food
+            - cell "Fixed" [ref=e195]
+            - cell "MX$18,000" [ref=e196]
+            - cell "Remove Cake and midnight snack" [ref=e197]:
+              - button "Remove Cake and midnight snack" [ref=e198] [cursor=pointer]: x
+          - row "Use Personal attire and beauty Personal attire and beauty Gown, groom attire, hair and makeup. Personal Fixed MX$63,000 Remove Personal attire and beauty" [ref=e199]:
+            - cell "Use Personal attire and beauty" [ref=e200]:
+              - checkbox "Use Personal attire and beauty" [checked] [ref=e201]
+            - cell "Personal attire and beauty Gown, groom attire, hair and makeup." [ref=e202]:
+              - text: Personal attire and beauty
+              - generic [ref=e203]: Gown, groom attire, hair and makeup.
+            - cell "Personal" [ref=e204]:
+              - generic [ref=e205]: Personal
+            - cell "Fixed" [ref=e206]
+            - cell "MX$63,000" [ref=e207]
+            - cell "Remove Personal attire and beauty" [ref=e208]:
+              - button "Remove Personal attire and beauty" [ref=e209] [cursor=pointer]: x
+          - row "Use Guest transportation Guest transportation Base transport plus 100 MXN per guest above 100. Guest experience MX$15,000 + extra guest buffer MX$18,200 Remove Guest transportation" [ref=e210]:
+            - cell "Use Guest transportation" [ref=e211]:
+              - checkbox "Use Guest transportation" [checked] [ref=e212]
+            - cell "Guest transportation Base transport plus 100 MXN per guest above 100." [ref=e213]:
+              - text: Guest transportation
+              - generic [ref=e214]: Base transport plus 100 MXN per guest above 100.
+            - cell "Guest experience" [ref=e215]:
+              - generic [ref=e216]: Guest experience
+            - cell "MX$15,000 + extra guest buffer" [ref=e217]
+            - cell "MX$18,200" [ref=e218]
+            - cell "Remove Guest transportation" [ref=e219]:
+              - button "Remove Guest transportation" [ref=e220] [cursor=pointer]: x
+          - row "Use Welcome bags Welcome bags Local snacks, sunscreen, itinerary. Guest experience MX$50 x guests MX$6,600 Remove Welcome bags" [ref=e221]:
+            - cell "Use Welcome bags" [ref=e222]:
+              - checkbox "Use Welcome bags" [checked] [ref=e223]
+            - cell "Welcome bags Local snacks, sunscreen, itinerary." [ref=e224]:
+              - text: Welcome bags
+              - generic [ref=e225]: Local snacks, sunscreen, itinerary.
+            - cell "Guest experience" [ref=e226]:
+              - generic [ref=e227]: Guest experience
+            - cell "MX$50 x guests" [ref=e228]
+            - cell "MX$6,600" [ref=e229]
+            - cell "Remove Welcome bags" [ref=e230]:
+              - button "Remove Welcome bags" [ref=e231] [cursor=pointer]: x
+          - row "Use Stationery and signage Stationery and signage Save-the-dates, invites, signage, menus. Stationery Fixed MX$11,000 Remove Stationery and signage" [ref=e232]:
+            - cell "Use Stationery and signage" [ref=e233]:
+              - checkbox "Use Stationery and signage" [checked] [ref=e234]
+            - cell "Stationery and signage Save-the-dates, invites, signage, menus." [ref=e235]:
+              - text: Stationery and signage
+              - generic [ref=e236]: Save-the-dates, invites, signage, menus.
+            - cell "Stationery" [ref=e237]:
+              - generic [ref=e238]: Stationery
+            - cell "Fixed" [ref=e239]
+            - cell "MX$11,000" [ref=e240]
+            - cell "Remove Stationery and signage" [ref=e241]:
+              - button "Remove Stationery and signage" [ref=e242] [cursor=pointer]: x
+          - row "Use Photobooth / polaroid station Photobooth / polaroid station Optional guest activity. Entertainment Fixed MX$5,000 Remove Photobooth / polaroid station" [ref=e243]:
+            - cell "Use Photobooth / polaroid station" [ref=e244]:
+              - checkbox "Use Photobooth / polaroid station" [checked] [ref=e245]
+            - cell "Photobooth / polaroid station Optional guest activity." [ref=e246]:
+              - text: Photobooth / polaroid station
+              - generic [ref=e247]: Optional guest activity.
+            - cell "Entertainment" [ref=e248]:
+              - generic [ref=e249]: Entertainment
+            - cell "Fixed" [ref=e250]
+            - cell "MX$5,000" [ref=e251]
+            - cell "Remove Photobooth / polaroid station" [ref=e252]:
+              - button "Remove Photobooth / polaroid station" [ref=e253] [cursor=pointer]: x
+          - row "Use Tips / gratuities Tips / gratuities Venue staff and vendor envelopes. Other Fixed MX$10,000 Remove Tips / gratuities" [ref=e254]:
+            - cell "Use Tips / gratuities" [ref=e255]:
+              - checkbox "Use Tips / gratuities" [checked] [ref=e256]
+            - cell "Tips / gratuities Venue staff and vendor envelopes." [ref=e257]:
+              - text: Tips / gratuities
+              - generic [ref=e258]: Venue staff and vendor envelopes.
+            - cell "Other" [ref=e259]:
+              - generic [ref=e260]: Other
+            - cell "Fixed" [ref=e261]
+            - cell "MX$10,000" [ref=e262]
+            - cell "Remove Tips / gratuities" [ref=e263]:
+              - button "Remove Tips / gratuities" [ref=e264] [cursor=pointer]: x
+    - complementary [ref=e265]:
+      - generic [ref=e266]:
+        - heading "Add cost" [level=2] [ref=e267]
+        - generic [ref=e268]:
+          - generic [ref=e269]:
+            - generic [ref=e270]: Name
+            - textbox "Name" [ref=e271]:
+              - /placeholder: e.g. Dance floor
+          - generic [ref=e272]:
+            - generic [ref=e273]: Category
+            - textbox "Category" [ref=e274]:
+              - /placeholder: Decor
+          - generic [ref=e275]:
+            - generic [ref=e276]: Amount / rate
+            - spinbutton "Amount / rate" [ref=e277]
+          - generic [ref=e278]:
+            - generic [ref=e279]: Scale
+            - combobox "Scale" [ref=e280]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+          - button "Add cost" [ref=e281] [cursor=pointer]
+      - generic [ref=e282]:
+        - heading "Breakdown" [level=2] [ref=e283]
+        - generic [ref=e284]:
+          - generic [ref=e285]:
+            - term [ref=e286]: Base package
+            - definition [ref=e287]: MX$223,832
+          - generic [ref=e288]:
+            - term [ref=e289]: Extra guests before IVA
+            - definition [ref=e290]: MX$71,626
+          - generic [ref=e291]:
+            - term [ref=e292]: Venue add-ons
+            - definition [ref=e293]: MX$45,100
+          - generic [ref=e294]:
+            - term [ref=e295]: Service 15%
+            - definition [ref=e296]: MX$33,575
+          - generic [ref=e297]:
+            - term [ref=e298]: IVA 16%
+            - definition [ref=e299]: MX$54,489
+          - generic [ref=e300]:
+            - term [ref=e301]: Venue total
+            - definition [ref=e302]: MX$428,622
+          - generic [ref=e303]:
+            - term [ref=e304]: External costs
+            - definition [ref=e305]: MX$303,400
+          - generic [ref=e306]:
+            - term [ref=e307]: Contingency
+            - definition [ref=e308]: MX$54,902
+          - generic [ref=e309]:
+            - term [ref=e310]: Deposit credit
+            - definition [ref=e311]: MX$92,500

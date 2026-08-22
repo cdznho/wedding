@@ -1,0 +1,46 @@
+- generic [active] [ref=f1e1]:
+  - navigation "Primary navigation" [ref=f1e2]:
+    - link "M & C" [ref=f1e3] [cursor=pointer]:
+      - /url: /
+    - generic [ref=f1e4]:
+      - link "Weekend" [ref=f1e5] [cursor=pointer]:
+        - /url: "#weekend"
+      - link "Details" [ref=f1e6] [cursor=pointer]:
+        - /url: "#details"
+      - link "RSVP ✦" [ref=f1e7] [cursor=pointer]:
+        - /url: "#rsvp"
+  - group "Language" [ref=f1e8]:
+    - button "English" [ref=f1e9] [cursor=pointer]
+    - button "Español" [ref=f1e17] [cursor=pointer]
+    - button "Nederlands" [ref=f1e23] [cursor=pointer]
+  - button "Play ocean" [ref=f1e28] [cursor=pointer]
+  - main [ref=f1e34]:
+    - main [ref=f1e363]:
+      - generic [ref=f1e364]:
+        - generic [ref=f1e365]:
+          - img "Ceremony at the cenote" [ref=f1e366]
+          - generic [ref=f1e367]: CEREMONY
+        - generic [ref=f1e368]:
+          - link "← Back to itinerary" [ref=f1e369] [cursor=pointer]:
+            - /url: /
+          - generic [ref=f1e370]: A closer look
+          - generic [ref=f1e371]:
+            - generic [ref=f1e372]: FRI
+            - generic [ref=f1e373]: April 30
+          - heading "Ceremony at the cenote" [level=1] [ref=f1e374]
+          - paragraph [ref=f1e375]: We gather by the water for the ceremony. Afterward, guests can swim in the cenote — please bring swim clothes.
+      - generic [ref=f1e376]:
+        - generic [ref=f1e377]:
+          - generic [ref=f1e378]:
+            - generic [ref=f1e379]: When
+            - strong [ref=f1e380]: Friday
+            - strong [ref=f1e381]: April 30
+            - emphasis [ref=f1e382]: 5 PM
+          - generic [ref=f1e383]:
+            - generic [ref=f1e384]: Where
+            - strong [ref=f1e385]: Cenote, Riviera Maya
+            - link "Open location in Maps ↗" [ref=f1e386] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/T1tiY36VLHQUkE6k6?g_st=ic
+        - generic [ref=f1e387]:
+          - generic [ref=f1e388]: Good to know
+          - paragraph [ref=f1e389]: Meet at the cenote at 5 PM for the ceremony. Afterward there will be the option to swim, so bring swim clothes and a small towel.

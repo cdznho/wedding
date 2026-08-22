@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wedding Budget Mapper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="budget.css?v=20260618-1658" />
+</head>
+<body>
+  <main class="budget-app">
+    <section class="event-detail" id="eventDetail" hidden></section>
+    <div id="budgetHome">
+    <header class="budget-header">
+      <div>
+        <a class="eyebrow-link" href="/planner">Private planner</a>
+        <h1>Budget mapper</h1>
+        <p>Blue Venado, Playa del Carmen. Adjust attendance, remove lines, or add your own costs. Totals update immediately.</p>
+      </div>
+      <div class="quote-pill">
+        <span>Actual Gold quote</span>
+        <strong>$345,535 MXN</strong>
+      </div>
+    </header>
+
+    <section class="venue-strip" aria-label="Blue Venado venue photos">
+      <article class="venue-hero">
+        <img src="https://delsolphotography.com/wp-content/uploads/2014/11/Blue-Venado-Venue-Riviera-Maya_0161.jpg" alt="Blue Venado beachfront venue in Playa del Carmen" />
+        <div>
+          <span>Venue</span>
+          <h2>Blue Venado, Playa del Carmen</h2>
+          <p>Private beach, palapa reception, Caribbean backdrop, and late-night party window built into the quote.</p>
+        </div>
+      </article>
+      <article>
+        <img src="https://delsolphotography.com/wp-content/uploads/2016/06/Blue-Venado-Beach-Club-0068Wedding_PN_.jpg" alt="Beach ceremony setup at Blue Venado" />
+        <span>Ceremony</span>
+      </article>
+      <article>
+        <img src="https://delsolphotography.com/wp-content/uploads/2016/06/Blue-Venado-Beach-Club-0067Wedding_PN_.jpg" alt="Blue Venado palapa wedding reception with string lights" />
+        <span>Reception</span>
+      </article>
+    </section>
+
+    <section class="control-strip" aria-label="Budget controls">
+      <label>
+        <span>People coming</span>
+        <input id="guestCount" type="number" min="1" step="1" inputmode="numeric" />
+      </label>
+      <label>
+        <span>Package</span>
+        <select id="packageOption">
+          <option>Gold</option>
+          <option>Silver</option>
+          <option>Platinum</option>
+        </select>
+      </label>
+      <label>
+        <span>FX MXN/USD</span>
+        <input id="fxRate" type="number" min="1" step="0.1" inputmode="decimal" />
+      </label>
+      <label>
+        <span>Contingency</span>
+        <input id="contingency" type="number" min="0" max="50" step="0.5" inputmode="decimal" />
+      </label>
+      <label>
+        <span>Budget cap</span>
+        <input id="budgetCap" type="number" min="0" step="1000" inputmode="numeric" />
+      </label>
+    </section>
+
+    <section class="detail-controls" aria-label="Detailed inputs">
+      <label>
+        <span>Friday welcome guests</span>
+        <input id="fridayGuests" type="number" min="0" step="1" inputmode="numeric" />
+      </label>
+      <label>
+        <span>Cenote ceremony guests</span>
+        <input id="cenoteGuests" type="number" min="0" step="1" inputmode="numeric" />
+      </label>
+      <label>
+        <span>Extra reception hours</span>
+        <input id="extraHours" type="number" min="0" step="1" inputmode="numeric" />
+      </label>
+      <label>
+        <span>Deposit paid USD</span>
+        <input id="depositUsd" type="number" min="0" step="100" inputmode="numeric" />
+      </label>
+    </section>
+
+    <section class="summary-grid" aria-label="Budget summary">
+      <article>
+        <span>Grand total</span>
+        <strong id="grandTotal">$0</strong>
+      </article>
+      <article>
+        <span>Remaining after deposit</span>
+        <strong id="remainingTotal">$0</strong>
+      </article>
+      <article>
+        <span>Cost per guest</span>
+        <strong id="perGuest">$0</strong>
+      </article>
+      <article id="capCard">
+        <span>Budget headroom</span>
+        <strong id="budgetHeadroom">$0</strong>
+      </article>
+    </section>
+
+    <section class="timeline-panel" aria-label="Wedding budget and event timeline">
+      <div class="section-head">
+        <div>
+          <h2>Editable event timeline</h2>
+          <p>Each moment has its own cost assignment and feeds the budget total.</p>
+        </div>
+        <div class="timeline-live">
+          <span id="timelinePeople">132 people</span>
+          <strong id="timelineRemaining">MX$0 remaining</strong>
+        </div>
+      </div>
+      <div class="timeline-track" id="timelineTrack"></div>
+      <div class="timeline-editor-head">
+        <div>
+          <h3>Step costs</h3>
+          <p>Edit time, place, notes, and cost logic for each part of the weekend.</p>
+        </div>
+        <button class="ghost-button" id="addTimelineStep" type="button">Add timeline step</button>
+      </div>
+      <div class="timeline-editor" id="timelineEditor"></div>
+    </section>
+
+    <section class="workspace">
+      <div class="cost-panel">
+        <div class="section-head">
+          <div>
+            <h2>Cost lines</h2>
+            <p>Uncheck a row to exclude it, or remove it from this scenario.</p>
+          </div>
+          <button class="ghost-button" id="restoreDefaults" type="button">Restore defaults</button>
+        </div>
+        <div class="cost-table-wrap">
+          <table class="cost-table">
+            <thead>
+              <tr>
+                <th>Use</th>
+                <th>Cost</th>
+                <th>Category</th>
+                <th>Calculation</th>
+                <th class="amount-col">Amount</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="costRows"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <aside class="side-panel">
+        <section>
+          <h2>Add cost</h2>
+          <form id="addCostForm" class="add-form">
+            <label>
+              <span>Name</span>
+              <input name="name" required placeholder="e.g. Dance floor" />
+            </label>
+            <label>
+              <span>Category</span>
+              <input name="category" placeholder="Decor" />
+            </label>
+            <label>
+              <span>Amount / rate</span>
+              <input name="amount" type="number" min="0" step="100" required inputmode="decimal" />
+            </label>
+            <label>
+              <span>Scale</span>
+              <select name="scale">
+                <option value="fixed">Fixed cost</option>
+                <option value="perGuest">Per guest</option>
+                <option value="perExtraGuest">Per guest above 100</option>
+                <option value="perFridayGuest">Per Friday guest</option>
+                <option value="perCenoteGuest">Per cenote guest</option>
+              </select>
+            </label>
+            <button class="primary-button" type="submit">Add cost</button>
+          </form>
+        </section>
+
+        <section>
+          <h2>Breakdown</h2>
+          <dl class="breakdown" id="breakdown"></dl>
+        </section>
+      </aside>
+    </section>
+    </div>
+  </main>
+
+  <script src="budget.js?v=20260618-1658"></script>
+</body>
+</html>

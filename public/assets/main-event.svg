@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd29b"></stop>
+      <stop offset="0.45" stop-color="#ff9a6e"></stop>
+      <stop offset="1" stop-color="#e85d47"></stop>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b7a8a"></stop>
+      <stop offset="1" stop-color="#0f3a52"></stop>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff3c9"></stop>
+      <stop offset="0.7" stop-color="#ffc857"></stop>
+      <stop offset="1" stop-color="#ffc857" stop-opacity="0"></stop>
+    </radialGradient>
+    <pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="transparent"></rect>
+      <circle cx="1" cy="1" r="0.4" fill="#000" opacity="0.08"></circle>
+      <circle cx="3" cy="3" r="0.3" fill="#fff" opacity="0.06"></circle>
+    </pattern>
+  </defs>
+
+  
+  <rect width="800" height="380" fill="url(#sky)"></rect>
+  
+  <circle cx="580" cy="240" r="130" fill="url(#sun)"></circle>
+  <circle cx="580" cy="240" r="72" fill="#fff3c9" opacity="0.9"></circle>
+
+  
+  <g stroke="#2a1d15" stroke-width="1" opacity="0.25">
+    <line x1="0" y1="380" x2="800" y2="380"></line>
+    <line x1="0" y1="382" x2="800" y2="382" stroke-dasharray="2 6"></line>
+  </g>
+
+  
+  <rect y="380" width="800" height="220" fill="url(#sea)"></rect>
+  
+  <g fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.35">
+    <path d="M0 420 Q 40 412, 80 420 T 160 420 T 240 420 T 320 420 T 400 420 T 480 420 T 560 420 T 640 420 T 720 420 T 800 420"></path>
+    <path d="M0 450 Q 40 442, 80 450 T 160 450 T 240 450 T 320 450 T 400 450 T 480 450 T 560 450 T 640 450 T 720 450 T 800 450" opacity="0.7"></path>
+    <path d="M0 485 Q 40 478, 80 485 T 160 485 T 240 485 T 320 485 T 400 485 T 480 485 T 560 485 T 640 485 T 720 485 T 800 485" opacity="0.5"></path>
+    <path d="M0 525 Q 40 518, 80 525 T 160 525 T 240 525 T 320 525 T 400 525 T 480 525 T 560 525 T 640 525 T 720 525 T 800 525" opacity="0.35"></path>
+  </g>
+
+  
+  <g transform="translate(70 380)" fill="#1a0e08">
+    <rect x="-3" y="-260" width="6" height="260" rx="2"></rect>
+    <g transform="translate(0 -260)">
+      <path d="M0 0 Q -30 -8, -80 -14 Q -48 -2, 0 0"></path>
+      <path d="M0 0 Q 30 -10, 78 -8 Q 45 -4, 0 0"></path>
+      <path d="M0 0 Q -18 -30, -60 -60 Q -30 -28, 0 0"></path>
+      <path d="M0 0 Q 18 -30, 62 -58 Q 30 -26, 0 0"></path>
+      <path d="M0 0 Q 0 -30, 10 -70 Q -4 -30, 0 0"></path>
+      <circle cx="-6" cy="4" r="3"></circle>
+      <circle cx="6" cy="4" r="3"></circle>
+      <circle cx="0" cy="8" r="3"></circle>
+    </g>
+  </g>
+
+  
+  <g transform="translate(140 380)" fill="#2a1d15" opacity="0.7">
+    <rect x="-2.5" y="-210" width="5" height="210" rx="2"></rect>
+    <g transform="translate(0 -210)">
+      <path d="M0 0 Q -25 -6, -68 -10 Q -40 -1, 0 0"></path>
+      <path d="M0 0 Q 26 -8, 68 -4 Q 40 -3, 0 0"></path>
+      <path d="M0 0 Q -14 -26, -50 -50 Q -24 -22, 0 0"></path>
+      <path d="M0 0 Q 14 -26, 52 -48 Q 24 -20, 0 0"></path>
+      <path d="M0 0 Q 0 -28, 8 -58 Q -4 -26, 0 0"></path>
+    </g>
+  </g>
+
+  
+  <g font-family="Georgia, &#39;Libre Caslon Text&#39;, serif">
+    <text x="400" y="265" text-anchor="middle" font-size="200" font-style="italic" fill="#1a0e08" font-weight="400" letter-spacing="-6">May</text>
+    <text x="400" y="360" text-anchor="middle" font-size="74" fill="#1a0e08" letter-spacing="16">·  01  ·</text>
+  </g>
+
+  
+  <g transform="translate(380 540)" fill="#1a0e08">
+    
+    <g transform="translate(-18 0)">
+      <circle cx="0" cy="-28" r="4"></circle>
+      <path d="M-3 -24 Q -3 -10, -5 0 L -2 0 Q 0 -10, 0 -22 Q 0 -10, 2 0 L 5 0 Q 3 -10, 3 -24 Z"></path>
+    </g>
+    
+    <g transform="translate(8 2)">
+      <circle cx="0" cy="-28" r="4"></circle>
+      <path d="M-3 -24 Q -3 -10, -5 0 L -2 0 Q 0 -10, 0 -22 Q 0 -10, 2 0 L 5 0 Q 3 -10, 3 -24 Z"></path>
+    </g>
+    
+    <path d="M-15 -12 Q -3 -16, 4 -12" stroke="#1a0e08" stroke-width="1.5" fill="none"></path>
+  </g>
+
+  
+  <g stroke="#1a0e08" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M150 130 Q 160 120, 170 130 Q 180 120, 190 130"></path>
+    <path d="M260 80 Q 266 74, 272 80 Q 278 74, 284 80"></path>
+    <path d="M700 110 Q 708 104, 716 110 Q 724 104, 732 110"></path>
+  </g>
+
+  
+  <g transform="translate(690 70) rotate(-12)">
+    <rect x="-56" y="-20" width="112" height="40" fill="none" stroke="#1a0e08" stroke-width="2"></rect>
+    <rect x="-52" y="-16" width="104" height="32" fill="none" stroke="#1a0e08" stroke-width="1"></rect>
+    <text x="0" y="-2" text-anchor="middle" font-family="&#39;Space Mono&#39;, monospace" font-size="10" fill="#1a0e08" letter-spacing="2">MAIN EVENT</text>
+    <text x="0" y="12" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#1a0e08">El día</text>
+  </g>
+
+  
+  <g transform="translate(80 540)">
+    <rect x="-60" y="-14" width="120" height="28" fill="#fff5ea" stroke="#1a0e08" stroke-width="1.5" transform="rotate(-4)"></rect>
+    <text x="0" y="4" text-anchor="middle" font-family="&#39;Space Mono&#39;, monospace" font-size="10" fill="#1a0e08" letter-spacing="2" transform="rotate(-4)">ADMIT · TWO HEARTS</text>
+  </g>
+
+  
+  <rect width="800" height="600" fill="url(#grain)" opacity="0.6"></rect>
+</svg>

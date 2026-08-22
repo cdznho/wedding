@@ -1,0 +1,319 @@
+- generic [active] [ref=e1]:
+  - navigation "Primary navigation" [ref=e2]:
+    - link "M & C" [ref=e3] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e4]:
+      - link "Weekend" [ref=e5] [cursor=pointer]:
+        - /url: "#weekend"
+      - link "Details" [ref=e6] [cursor=pointer]:
+        - /url: "#details"
+      - link "RSVP ✦" [ref=e7] [cursor=pointer]:
+        - /url: "#rsvp"
+      - link "Private planner" [ref=e8] [cursor=pointer]:
+        - /url: /planner
+  - group "Language" [ref=e9]:
+    - button "English" [ref=e10] [cursor=pointer]
+    - button "Español" [ref=e18] [cursor=pointer]
+    - button "Nederlands" [ref=e24] [cursor=pointer]
+  - button "Play ocean" [ref=e29] [cursor=pointer]
+  - main [ref=e35]:
+    - generic [ref=e36]:
+      - img [ref=e38]:
+        - generic [ref=e41]: PLAYA DEL CARMEN · MÉXICO · MAY 01 · 2027 ·
+        - generic [ref=e42]:
+          - generic [ref=e43]: save
+          - generic [ref=e44]: the date
+      - generic [ref=e45]:
+        - generic [ref=e47]: Boarding pass · Personal invitation
+        - generic [ref=e49]: Welcome aboard
+      - heading "Mariana & Cedric" [level=1] [ref=e50]:
+        - generic [ref=e51]: Mariana
+        - emphasis [ref=e52]: "&"
+        - generic [ref=e53]: Cedric
+      - generic [ref=e54]:
+        - generic [ref=e56]: From Irapuato
+        - generic [ref=e58]: and Wevelgem
+        - generic [ref=e60]: to the rest of the world
+        - strong [ref=e62]: Playa del Carmen · 01.05.27
+      - generic [ref=e64]:
+        - figure [ref=e65]:
+          - generic [ref=e68]: TEOTIHUACÁN · 05:42 AM
+        - figure [ref=e69]:
+          - generic [ref=e72]: DUBAI · RED DUNES
+        - generic [ref=e73]:
+          - generic [ref=e74]: ARRIVING
+          - generic [ref=e75]: MAY 2027
+      - generic [ref=e80]:
+        - generic [ref=e81]: Countdown · celebration
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]: "258"
+            - generic [ref=e85]: Days
+          - generic [ref=e86]:
+            - generic [ref=e87]: "07"
+            - generic [ref=e88]: Hours
+          - generic [ref=e89]:
+            - generic [ref=e90]: "41"
+            - generic [ref=e91]: Minutes
+          - generic [ref=e92]:
+            - generic [ref=e93]: "42"
+            - generic [ref=e94]: Seconds
+          - generic [ref=e97]:
+            - generic [ref=e98]: Save the date
+            - generic [ref=e99]: Friday, April 30 & Saturday, May 1, 2027
+            - generic [ref=e100]: Blue Venado · Playa del Carmen
+      - paragraph [ref=e101]: Scroll for the full story ↓
+    - generic [ref=e102]: MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · SAVE THE DATE · ☀ · A WEDDING BY THE SEA · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · SAVE THE DATE · ☀ · A WEDDING BY THE SEA · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · SAVE THE DATE · ☀ · A WEDDING BY THE SEA · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · SAVE THE DATE · ☀ · A WEDDING BY THE SEA · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · SAVE THE DATE · ☀ · A WEDDING BY THE SEA · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · SAVE THE DATE · ☀ · A WEDDING BY THE SEA · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · SAVE THE DATE · ☀ · A WEDDING BY THE SEA · ☀ · MARIANA & CEDRIC · PLAYA DEL CARMEN 2027 · ☀ · SAVE THE DATE · ☀ · A WEDDING BY THE SEA · ☀ ·
+    - generic [ref=e105]:
+      - generic [ref=e106]:
+        - generic [ref=e107]: Chapter One · Mexico City
+        - heading [level=2] [ref=e108]:
+          - text: A
+          - emphasis [ref=e109]: Le Wagon
+          - text: love story.
+        - paragraph [ref=e110]: We met in Mexico City. Cedric flew in to teach Data Science at Le Wagon; Mariana was part of the Le Wagon Mexico team that kept the whole thing running. One batch turned into one kiss, then a trip to Quintana Roo, then a whole world of stamps in the passport.
+        - paragraph [ref=e111]: Four years later, we'd like to add one more stamp — and we'd love you there.
+        - generic [ref=e112]:
+          - generic [ref=e113]: ✦
+          - generic [ref=e114]: Riviera Maya, Quintana Roo
+          - generic [ref=e115]: ✦
+      - generic [ref=e116]:
+        - figure [ref=e117]:
+          - generic [ref=e120]: GUANAJUATO
+        - figure [ref=e121]:
+          - generic [ref=e123]: PUERTO ESCONDIDO
+        - figure [ref=e124]:
+          - generic [ref=e127]: NINH BÌNH
+        - generic [ref=e128]:
+          - generic [ref=e129]: EST. 2024
+          - generic [ref=e130]: MÉXICO
+    - generic [ref=e135]:
+      - generic [ref=e136]:
+        - generic [ref=e137]:
+          - generic [ref=e138]: Chapter Two · Six days
+          - heading [level=2] [ref=e139]:
+            - text: The
+            - emphasis [ref=e140]: weekend
+            - text: itinerary
+        - generic [ref=e141]:
+          - generic [ref=e142]: Apr 29 — May 4
+          - generic [ref=e143]: Riviera Maya, QR
+      - generic [ref=e144]:
+        - article [ref=e145]:
+          - generic [ref=e146]:
+            - generic [ref=e147]: THU
+            - generic [ref=e148]: April 29
+          - heading "Icebreaker activity" [level=3] [ref=e150]
+          - button "Snorkeling on Cozumel" [ref=e152] [cursor=pointer]:
+            - generic [ref=e153]: Day trip
+            - generic [ref=e154]:
+              - generic [ref=e155]: Snorkeling on Cozumel
+              - generic [ref=e156]: Read more ↗
+            - generic [ref=e157]: ↗
+          - generic [ref=e158]: OPTIONAL
+        - article [ref=e159]:
+          - generic [ref=e160]:
+            - generic [ref=e161]: FRI
+            - generic [ref=e162]: April 30
+          - heading "Official Ceremony" [level=3] [ref=e164]
+          - generic [ref=e165]:
+            - button "Official Ceremony" [ref=e166] [cursor=pointer]:
+              - generic [ref=e167]: 5 PM
+              - generic [ref=e168]:
+                - generic [ref=e169]: Ceremony at the cenote · ends at 6:30 PM
+                - generic [ref=e170]: Read more ↗
+              - generic [ref=e171]: ↗
+            - button "Intimate family dinner · invite-only" [ref=e172] [cursor=pointer]:
+              - generic [ref=e173]: 8 PM
+              - generic [ref=e174]:
+                - generic [ref=e175]: Intimate family dinner · invite-only
+                - generic [ref=e176]: Read more ↗
+              - generic [ref=e177]: ↗
+          - generic [ref=e178]: CEREMONY
+        - article [ref=e179]:
+          - generic [ref=e180]:
+            - generic [ref=e181]: SAT
+            - generic [ref=e182]: May 1
+          - heading "Celebration & Party Time" [level=3] [ref=e184]
+          - button "Dinner & Dancing" [ref=e186] [cursor=pointer]:
+            - generic [ref=e187]: 5 PM onward
+            - generic [ref=e188]:
+              - generic [ref=e189]: Dinner & Dancing
+              - generic [ref=e190]: Read more ↗
+            - generic [ref=e191]: ↗
+          - generic [ref=e192]: PARTY
+        - article [ref=e193]:
+          - generic [ref=e194]:
+            - generic [ref=e195]: SUN
+            - generic [ref=e196]: May 2
+          - heading "Recovery day" [level=3] [ref=e198]
+          - button "No planned activity · city centre suggestion" [ref=e200] [cursor=pointer]:
+            - generic [ref=e202]:
+              - generic [ref=e203]: No planned activity · city centre suggestion
+              - generic [ref=e204]: Read more ↗
+            - generic [ref=e205]: ↗
+          - generic [ref=e206]: OPTIONAL
+        - article [ref=e207]:
+          - generic [ref=e208]:
+            - generic [ref=e209]: MON
+            - generic [ref=e210]: May 3
+          - heading "Chichén Itzá" [level=3] [ref=e212]
+          - button "Chichén Itzá" [ref=e214] [cursor=pointer]:
+            - generic [ref=e215]: Day trip
+            - generic [ref=e216]:
+              - generic [ref=e217]: Chichén Itzá
+              - generic [ref=e218]: Read more ↗
+            - generic [ref=e219]: ↗
+          - generic [ref=e220]: OPTIONAL
+        - article [ref=e221]:
+          - generic [ref=e222]:
+            - generic [ref=e223]: TUE
+            - generic [ref=e224]: May 4
+          - heading "Xcaret" [level=3] [ref=e226]
+          - button "Xcaret" [ref=e228] [cursor=pointer]:
+            - generic [ref=e229]: Afternoon / evening
+            - generic [ref=e230]:
+              - generic [ref=e231]: Xcaret
+              - generic [ref=e232]: Read more ↗
+            - generic [ref=e233]: ↗
+          - generic [ref=e234]: OPTIONAL
+      - generic [ref=e237]:
+        - generic [ref=e238]: Outside the plan · hidden gem
+        - heading "Holbox Island" [level=3] [ref=e239]
+        - paragraph [ref=e240]: A personal suggestion for anyone extending their stay — this is not part of the official wedding planning.
+        - paragraph [ref=e241]: Want more tips for Mexico if you have extra time? Contact either one of us.
+        - button "Read more ↗" [ref=e242] [cursor=pointer]
+    - generic [ref=e243]:
+      - generic [ref=e244]:
+        - generic [ref=e245]: Chapter Three · Logistics
+        - heading [level=2] [ref=e246]:
+          - text: Everything you need to
+          - emphasis [ref=e247]: pack
+          - text: .
+      - generic [ref=e248]:
+        - generic [ref=e249]:
+          - generic [ref=e250]: 01 — Where to stay
+          - heading "Arrange your own accommodation" [level=3] [ref=e251]
+          - paragraph [ref=e252]: No hotel is provided by us, so please arrange your own accommodation. We have included suggestions to help you choose.
+          - button "See three hotel suggestions →" [ref=e253] [cursor=pointer]
+        - generic [ref=e254]:
+          - generic: linen
+          - generic [ref=e255]: 02 — Dress code
+          - heading "Beach formal." [level=3] [ref=e256]
+          - paragraph [ref=e257]:
+            - text: Think flowy, breathable, unfussy. Linen suits, long dresses, something you can dance in.
+            - strong [ref=e258]: Bring swim clothes for the cenote ceremony day.
+          - generic [ref=e259]:
+            - generic [ref=e260]: Linen
+            - generic [ref=e261]: Flowy
+            - generic [ref=e262]: Breathable
+            - generic [ref=e263]: No heels on sand
+            - generic [ref=e264]: Swimwear for Friday
+      - generic [ref=e265]:
+        - heading "Good questions" [level=3] [ref=e266]
+        - generic [ref=e267]:
+          - generic [ref=e268]:
+            - button "What language will the ceremony be in? +" [ref=e269] [cursor=pointer]:
+              - generic [ref=e270]: What language will the ceremony be in?
+              - generic [ref=e271]: +
+            - generic: The ceremony will be in Spanish, but we'll provide a little overview in English.
+          - generic [ref=e273]:
+            - button "Can I bring a plus-one? +" [ref=e274] [cursor=pointer]:
+              - generic [ref=e275]: Can I bring a plus-one?
+              - generic [ref=e276]: +
+            - generic: If your invitation includes one, yes — please inform us and add their name on the RSVP so we can plan the seating chart.
+          - generic [ref=e278]:
+            - button "Are kids invited? +" [ref=e279] [cursor=pointer]:
+              - generic [ref=e280]: Are kids invited?
+              - generic [ref=e281]: +
+            - generic: Adult-focused weekend, but please reach out directly if you're traveling with little ones — we'll figure it out together.
+          - generic [ref=e283]:
+            - button "What about the cenote? +" [ref=e284] [cursor=pointer]:
+              - generic [ref=e285]: What about the cenote?
+              - generic [ref=e286]: +
+            - generic: The Friday ceremony is at 5 PM at the cenote. After the ceremony there will be the option to swim, so bring swim clothes and a small towel.
+          - generic [ref=e288]:
+            - button "Any dietary needs? +" [ref=e289] [cursor=pointer]:
+              - generic [ref=e290]: Any dietary needs?
+              - generic [ref=e291]: +
+            - generic: Let us know on the RSVP form — we'll make sure everyone is fed and happy.
+          - generic [ref=e293]:
+            - button "Where should I stay? +" [ref=e294] [cursor=pointer]:
+              - generic [ref=e295]: Where should I stay?
+              - generic [ref=e296]: +
+            - generic [ref=e297]:
+              - text: No hotel is provided by us, so please arrange your own accommodation. The couple will stay at Vidanta from Wednesday, April 28 until Wednesday, May 5, and you are welcome to consider it too.
+              - link "See hotel suggestions ↗" [ref=e298] [cursor=pointer]:
+                - /url: /hotels
+    - generic [ref=e299]:
+      - generic [ref=e300]:
+        - generic [ref=e301]: Chapter Four · Your seat
+        - heading [level=2] [ref=e302]:
+          - text: Please
+          - emphasis [ref=e303]: RSVP
+          - text: by 1 October 2026.
+      - generic [ref=e306]:
+        - generic [ref=e307]:
+          - generic [ref=e308]: Already registered? Search your name
+          - textbox "Already registered? Search your name" [ref=e309]:
+            - /placeholder: Type the first 3 letters of your name
+          - generic [ref=e310]: Names will appear after you type the first three letters.
+        - generic [ref=e311]:
+          - generic [ref=e312]: Full name *
+          - textbox "Full name *" [ref=e313]
+        - generic [ref=e314]:
+          - generic [ref=e315]: Email *
+          - textbox "Email *" [ref=e316]
+        - generic [ref=e317]:
+          - generic [ref=e318]: WhatsApp number
+          - textbox "WhatsApp number" [ref=e319]:
+            - /placeholder: +52 …
+        - generic [ref=e320]:
+          - generic [ref=e321]: Will you attend? *
+          - group "Will you attend? *" [ref=e322]:
+            - button "Joyfully attending" [ref=e323] [cursor=pointer]
+            - button "Sadly, cannot make it" [ref=e324] [cursor=pointer]
+        - generic [ref=e325]:
+          - generic [ref=e326]: Plus-one name (if applicable)
+          - textbox "Plus-one name (if applicable)" [ref=e327]
+        - generic [ref=e328]:
+          - generic [ref=e329]: Song request 🎵
+          - textbox "Song request 🎵" [ref=e330]:
+            - /placeholder: What would get you on the dance floor?
+        - generic [ref=e331]:
+          - generic [ref=e332]: Dietary needs
+          - textbox "Dietary needs" [ref=e333]:
+            - /placeholder: Veg, gluten-free, allergies…
+        - generic [ref=e334]:
+          - generic [ref=e335]: Notes for us
+          - textbox "Notes for us" [ref=e336]:
+            - /placeholder: Anything you'd like us to know.
+        - generic [ref=e337]:
+          - generic [ref=e338]: Optional activities
+          - generic [ref=e339]:
+            - generic [ref=e340]:
+              - generic [ref=e341]: Thursday · Cozumel icebreaker
+              - group "Thursday · Cozumel icebreaker" [ref=e342]:
+                - button "Yes" [ref=e343] [cursor=pointer]
+                - button "No" [ref=e344] [cursor=pointer]
+                - button "Maybe" [ref=e345] [cursor=pointer]
+            - generic [ref=e346]:
+              - generic [ref=e347]: Monday · Chichén Itzá
+              - group "Monday · Chichén Itzá" [ref=e348]:
+                - button "Yes" [ref=e349] [cursor=pointer]
+                - button "No" [ref=e350] [cursor=pointer]
+                - button "Maybe" [ref=e351] [cursor=pointer]
+            - generic [ref=e352]:
+              - generic [ref=e353]: Tuesday · Xcaret
+              - group "Tuesday · Xcaret" [ref=e354]:
+                - button "Yes" [ref=e355] [cursor=pointer]
+                - button "No" [ref=e356] [cursor=pointer]
+                - button "Maybe" [ref=e357] [cursor=pointer]
+        - generic [ref=e358]:
+          - generic [ref=e359]: Boarding pass · no. 0001
+          - button "Send my RSVP ✈" [disabled] [ref=e360]
+        - status
+    - generic [ref=e361]:
+      - generic [ref=e362]: M × C · MMXXVII
+      - generic [ref=e363]: See you in Playa del Carmen.
+      - generic [ref=e364]: Made with love · Not transferable

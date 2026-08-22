@@ -1,0 +1,49 @@
+- generic [active] [ref=e1]:
+  - navigation "Primary navigation" [ref=e2]:
+    - link "M & C" [ref=e3] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e4]:
+      - link "Weekend" [ref=e5] [cursor=pointer]:
+        - /url: "#weekend"
+      - link "Details" [ref=e6] [cursor=pointer]:
+        - /url: "#details"
+      - link "RSVP ✦" [ref=e7] [cursor=pointer]:
+        - /url: "#rsvp"
+  - group "Language" [ref=e8]:
+    - button "English" [ref=e9] [cursor=pointer]
+    - button "Español" [ref=e17] [cursor=pointer]
+    - button "Nederlands" [ref=e23] [cursor=pointer]
+  - button "Play ocean" [ref=e28] [cursor=pointer]
+  - main [ref=e34]:
+    - main [ref=e35]:
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - img "Official Ceremony" [ref=e38]
+          - generic [ref=e39]: CEREMONY
+        - generic [ref=e40]:
+          - link "← Back to itinerary" [ref=e41] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e42]: A closer look
+          - generic [ref=e43]:
+            - generic [ref=e44]: FRI
+            - generic [ref=e45]: April 30
+          - heading "Official Ceremony" [level=1] [ref=e46]
+          - paragraph [ref=e47]: We gather by the water for the ceremony. The ceremony ends around 6:30 PM, followed by time for pictures and the option to swim in the cenote until 8 PM — please bring swim clothes.
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51]: When
+            - strong [ref=e52]: Friday
+            - strong [ref=e53]: April 30
+            - emphasis [ref=e54]: 5 PM
+          - generic [ref=e55]:
+            - generic [ref=e56]: Where
+            - strong [ref=e57]: Cenote Taak Bi Ha, Parque Dos Ojos
+            - link "Open location in Maps ↗" [ref=e58] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/T1tiY36VLHQUkE6k6?g_st=ic
+        - generic [ref=e59]:
+          - generic [ref=e60]: Good to know
+          - paragraph [ref=e61]: "The official ceremony starts at 5 PM and will end around 6:30 PM. From then until 8 PM there will be time for pictures and swimming in the cenote. Dress code: beach formal. It will be hot, but you will be able to swim in the cenote after the ceremony. We will offer transportation options from Playa del Carmen to the cenote."
+          - generic [ref=e62]:
+            - generic [ref=e63]: Dress code
+            - strong [ref=e64]: Beach formal

@@ -1,0 +1,1253 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link "Private planner" [ref=e6] [cursor=pointer]:
+          - /url: /planner
+        - heading "Budget mapper" [level=1] [ref=e7]
+        - paragraph [ref=e8]: Blue Venado, Playa del Carmen. Adjust attendance, remove lines, or add your own costs. Totals update immediately.
+      - generic [ref=e9]:
+        - generic [ref=e10]: Actual Gold quote
+        - strong [ref=e11]: $345,535 MXN
+    - region "Blue Venado venue photos" [ref=e12]:
+      - article [ref=e13]:
+        - img "Blue Venado beachfront venue in Playa del Carmen" [ref=e14]
+        - generic [ref=e15]:
+          - generic [ref=e16]: Venue
+          - heading "Blue Venado, Playa del Carmen" [level=2] [ref=e17]
+          - paragraph [ref=e18]: Private beach, palapa reception, Caribbean backdrop, and late-night party window built into the quote.
+      - article [ref=e19]:
+        - img "Beach ceremony setup at Blue Venado" [ref=e20]
+        - generic [ref=e21]: Ceremony
+      - article [ref=e22]:
+        - img "Blue Venado palapa wedding reception with string lights" [ref=e23]
+        - generic [ref=e24]: Reception
+    - region "Budget controls" [ref=e25]:
+      - generic [ref=e26]:
+        - generic [ref=e27]: People coming
+        - spinbutton "People coming" [ref=e28]: "132"
+      - generic [ref=e29]:
+        - generic [ref=e30]: Package
+        - combobox "Package" [ref=e31]:
+          - option "Gold" [selected]
+          - option "Silver"
+          - option "Platinum"
+      - generic [ref=e32]:
+        - generic [ref=e33]: FX MXN/USD
+        - spinbutton "FX MXN/USD" [ref=e34]: "18.5"
+      - generic [ref=e35]:
+        - generic [ref=e36]: Contingency
+        - spinbutton "Contingency" [ref=e37]: "7.5"
+      - generic [ref=e38]:
+        - generic [ref=e39]: Budget cap
+        - spinbutton "Budget cap" [ref=e40]: "750000"
+    - region "Detailed inputs" [ref=e41]:
+      - generic [ref=e42]:
+        - generic [ref=e43]: Friday welcome guests
+        - spinbutton "Friday welcome guests" [ref=e44]: "100"
+      - generic [ref=e45]:
+        - generic [ref=e46]: Cenote ceremony guests
+        - spinbutton "Cenote ceremony guests" [ref=e47]: "40"
+      - generic [ref=e48]:
+        - generic [ref=e49]: Extra reception hours
+        - spinbutton "Extra reception hours" [ref=e50]: "0"
+      - generic [ref=e51]:
+        - generic [ref=e52]: Deposit paid USD
+        - spinbutton "Deposit paid USD" [ref=e53]: "5000"
+    - region "Budget summary" [ref=e54]:
+      - article [ref=e55]:
+        - text: Grand total
+        - strong [ref=e56]: MX$786,923
+      - article [ref=e57]:
+        - text: Remaining after deposit
+        - strong [ref=e58]: MX$694,423
+      - article [ref=e59]:
+        - text: Cost per guest
+        - strong [ref=e60]: MX$5,962
+      - article [ref=e61]:
+        - text: Budget headroom
+        - strong [ref=e62]: "-MX$36,923"
+    - region "Wedding budget and event timeline" [ref=e63]:
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - heading "Editable event timeline" [level=2] [ref=e66]
+          - paragraph [ref=e67]: Each moment has its own cost assignment and feeds the budget total.
+        - generic [ref=e68]:
+          - generic [ref=e69]: 132 people
+          - strong [ref=e70]: MX$694,423 remaining
+      - generic [ref=e71]:
+        - article [ref=e72]:
+          - generic [ref=e73]: "1"
+          - button "Friday, 30 Apr · 9:00 AM Christian blessings TBD - Optional for guests. MX$0" [ref=e74] [cursor=pointer]:
+            - time [ref=e75]: Friday, 30 Apr · 9:00 AM
+            - heading "Christian blessings" [level=3] [ref=e76]
+            - paragraph [ref=e77]: TBD - Optional for guests.
+            - generic [ref=e78]: MX$0
+        - article [ref=e79]:
+          - generic [ref=e80]: "2"
+          - button "Friday, 30 Apr · 1:30 PM Meet guests at Playa del Carmen Ferry Port Playa del Carmen Ferry Port - Gather guests before traveling to Cozumel. MX$0" [ref=e81] [cursor=pointer]:
+            - time [ref=e82]: Friday, 30 Apr · 1:30 PM
+            - heading "Meet guests at Playa del Carmen Ferry Port" [level=3] [ref=e83]
+            - paragraph [ref=e84]: Playa del Carmen Ferry Port - Gather guests before traveling to Cozumel.
+            - generic [ref=e85]: MX$0
+        - article [ref=e86]:
+          - generic [ref=e87]: "3"
+          - button "Friday, 30 Apr · Afternoon Cozumel boat trip and icebreaker Cozumel - Swimming, snorkelling, rays, and guest introductions. MX$30,000" [ref=e88] [cursor=pointer]:
+            - time [ref=e89]: Friday, 30 Apr · Afternoon
+            - heading "Cozumel boat trip and icebreaker" [level=3] [ref=e90]
+            - paragraph [ref=e91]: Cozumel - Swimming, snorkelling, rays, and guest introductions.
+            - generic [ref=e92]: MX$30,000
+        - article [ref=e93]:
+          - generic [ref=e94]: "4"
+          - button "Friday, 30 Apr · Late afternoon Return to Playa del Carmen Playa del Carmen - Return in the late afternoon / early evening. MX$0" [ref=e95] [cursor=pointer]:
+            - time [ref=e96]: Friday, 30 Apr · Late afternoon
+            - heading "Return to Playa del Carmen" [level=3] [ref=e97]
+            - paragraph [ref=e98]: Playa del Carmen - Return in the late afternoon / early evening.
+            - generic [ref=e99]: MX$0
+        - article [ref=e100]:
+          - generic [ref=e101]: "5"
+          - 'button "Saturday, 1 May · 1:00-3:45 PM Preparation and make-up Mariana: Blue Venado bridal suite / Cedric: hotel - Hair and makeup assigned here; personal outfits are a general cost. MX$8,000" [ref=e102] [cursor=pointer]':
+            - time [ref=e103]: Saturday, 1 May · 1:00-3:45 PM
+            - heading "Preparation and make-up" [level=3] [ref=e104]
+            - paragraph [ref=e105]: "Mariana: Blue Venado bridal suite / Cedric: hotel - Hair and makeup assigned here; personal outfits are a general cost."
+            - generic [ref=e106]: MX$8,000
+        - article [ref=e107]:
+          - generic [ref=e108]: "6"
+          - button "Saturday, 1 May · 3:45-4:30 PM Transportation to Cenote Hotel / Blue Venado to Cenote - Who goes with what still TBD. Half of the guest transport budget. MX$9,100" [ref=e109] [cursor=pointer]:
+            - time [ref=e110]: Saturday, 1 May · 3:45-4:30 PM
+            - heading "Transportation to Cenote" [level=3] [ref=e111]
+            - paragraph [ref=e112]: Hotel / Blue Venado to Cenote - Who goes with what still TBD. Half of the guest transport budget.
+            - generic [ref=e113]: MX$9,100
+        - article [ref=e114]:
+          - generic [ref=e115]: "7"
+          - button "Saturday, 1 May · 4:30 PM Meeting at Cenote Cenote - Guest arrival and grouping before ritual. MX$0" [ref=e116] [cursor=pointer]:
+            - time [ref=e117]: Saturday, 1 May · 4:30 PM
+            - heading "Meeting at Cenote" [level=3] [ref=e118]
+            - paragraph [ref=e119]: Cenote - Guest arrival and grouping before ritual.
+            - generic [ref=e120]: MX$0
+        - article [ref=e121]:
+          - generic [ref=e122]: "8"
+          - button "Saturday, 1 May · 4:30-4:45 PM Ceremony setup, officiant and altar decor Cenote - Officiant/legal paperwork plus arch/altar decor assigned to the ceremony moment. MX$18,000" [ref=e123] [cursor=pointer]:
+            - time [ref=e124]: Saturday, 1 May · 4:30-4:45 PM
+            - heading "Ceremony setup, officiant and altar decor" [level=3] [ref=e125]
+            - paragraph [ref=e126]: Cenote - Officiant/legal paperwork plus arch/altar decor assigned to the ceremony moment.
+            - generic [ref=e127]: MX$18,000
+        - article [ref=e128]:
+          - generic [ref=e129]: "9"
+          - button "Saturday, 1 May · 4:45-5:30 PM Maya Wedding Ritual Cenote - Only 30 people inside; 1,600 USD base + 100 MXN per extra person. MX$30,600" [ref=e130] [cursor=pointer]:
+            - time [ref=e131]: Saturday, 1 May · 4:45-5:30 PM
+            - heading "Maya Wedding Ritual" [level=3] [ref=e132]
+            - paragraph [ref=e133]: Cenote - Only 30 people inside; 1,600 USD base + 100 MXN per extra person.
+            - generic [ref=e134]: MX$30,600
+        - article [ref=e135]:
+          - generic [ref=e136]: "10"
+          - button "Saturday, 1 May · 4:45-6:30 PM Photography coverage Cenote and Blue Venado - Covers photographer question and photoshoot window. MX$35,000" [ref=e137] [cursor=pointer]:
+            - time [ref=e138]: Saturday, 1 May · 4:45-6:30 PM
+            - heading "Photography coverage" [level=3] [ref=e139]
+            - paragraph [ref=e140]: Cenote and Blue Venado - Covers photographer question and photoshoot window.
+            - generic [ref=e141]: MX$35,000
+        - article [ref=e142]:
+          - generic [ref=e143]: "11"
+          - button "Saturday, 1 May · 4:45-9:00 PM Videography coverage Cenote and Blue Venado - Optional video / drone coverage. MX$25,000" [ref=e144] [cursor=pointer]:
+            - time [ref=e145]: Saturday, 1 May · 4:45-9:00 PM
+            - heading "Videography coverage" [level=3] [ref=e146]
+            - paragraph [ref=e147]: Cenote and Blue Venado - Optional video / drone coverage.
+            - generic [ref=e148]: MX$25,000
+        - article [ref=e149]:
+          - generic [ref=e150]: "12"
+          - button "Saturday, 1 May · 5:30-6:00 PM Transportation to Blue Venado Cenote to Blue Venado - Second transport leg. Half of the guest transport budget. MX$9,100" [ref=e151] [cursor=pointer]:
+            - time [ref=e152]: Saturday, 1 May · 5:30-6:00 PM
+            - heading "Transportation to Blue Venado" [level=3] [ref=e153]
+            - paragraph [ref=e154]: Cenote to Blue Venado - Second transport leg. Half of the guest transport budget.
+            - generic [ref=e155]: MX$9,100
+        - article [ref=e156]:
+          - generic [ref=e157]: "13"
+          - button "Saturday, 1 May · 6:00-6:30 PM Cocktail reception and photoshoot Blue Venado - Includes mezcal / tequila tasting and ceremony-cocktail sound package. MX$4,000" [ref=e158] [cursor=pointer]:
+            - time [ref=e159]: Saturday, 1 May · 6:00-6:30 PM
+            - heading "Cocktail reception and photoshoot" [level=3] [ref=e160]
+            - paragraph [ref=e161]: Blue Venado - Includes mezcal / tequila tasting and ceremony-cocktail sound package.
+            - generic [ref=e162]: MX$4,000
+        - article [ref=e163]:
+          - generic [ref=e164]: "14"
+          - button "Saturday, 1 May · 6:30-7:00 PM Starter Blue Venado - Included in Gold package dinner. MX$0" [ref=e165] [cursor=pointer]:
+            - time [ref=e166]: Saturday, 1 May · 6:30-7:00 PM
+            - heading "Starter" [level=3] [ref=e167]
+            - paragraph [ref=e168]: Blue Venado - Included in Gold package dinner.
+            - generic [ref=e169]: MX$0
+        - article [ref=e170]:
+          - generic [ref=e171]: "15"
+          - button "Saturday, 1 May · 7:00-7:30 PM Mariachi performance Blue Venado - Pronto pago promotion secured. MX$0" [ref=e172] [cursor=pointer]:
+            - time [ref=e173]: Saturday, 1 May · 7:00-7:30 PM
+            - heading "Mariachi performance" [level=3] [ref=e174]
+            - paragraph [ref=e175]: Blue Venado - Pronto pago promotion secured.
+            - generic [ref=e176]: MX$0
+        - article [ref=e177]:
+          - generic [ref=e178]: "16"
+          - button "Saturday, 1 May · 7:30-8:00 PM Main course Blue Venado - Included in Gold package dinner. MX$0" [ref=e179] [cursor=pointer]:
+            - time [ref=e180]: Saturday, 1 May · 7:30-8:00 PM
+            - heading "Main course" [level=3] [ref=e181]
+            - paragraph [ref=e182]: Blue Venado - Included in Gold package dinner.
+            - generic [ref=e183]: MX$0
+        - article [ref=e184]:
+          - generic [ref=e185]: "17"
+          - button "Saturday, 1 May · 8:00-8:20 PM Cedric presentation Blue Venado - Presentation / speeches moment. MX$0" [ref=e186] [cursor=pointer]:
+            - time [ref=e187]: Saturday, 1 May · 8:00-8:20 PM
+            - heading "Cedric presentation" [level=3] [ref=e188]
+            - paragraph [ref=e189]: Blue Venado - Presentation / speeches moment.
+            - generic [ref=e190]: MX$0
+        - article [ref=e191]:
+          - generic [ref=e192]: "18"
+          - button "Saturday, 1 May · 8:30-9:00 PM Dessert Blue Venado - Wedding cake is separate from Gold package. MX$8,000" [ref=e193] [cursor=pointer]:
+            - time [ref=e194]: Saturday, 1 May · 8:30-9:00 PM
+            - heading "Dessert" [level=3] [ref=e195]
+            - paragraph [ref=e196]: Blue Venado - Wedding cake is separate from Gold package.
+            - generic [ref=e197]: MX$8,000
+        - article [ref=e198]:
+          - generic [ref=e199]: "19"
+          - 'button "Saturday, 1 May · 9:00 PM-late Dance Blue Venado - Opening dance: Baby I''m Yours. Second: Come Back And Stay. Third: Bad Bunny TBD. MX$0" [ref=e200] [cursor=pointer]':
+            - time [ref=e201]: Saturday, 1 May · 9:00 PM-late
+            - heading "Dance" [level=3] [ref=e202]
+            - paragraph [ref=e203]: "Blue Venado - Opening dance: Baby I'm Yours. Second: Come Back And Stay. Third: Bad Bunny TBD."
+            - generic [ref=e204]: MX$0
+        - article [ref=e205]:
+          - generic [ref=e206]: "20"
+          - button "Saturday, 1 May · Late night Midnight snack Blue Venado - Tacos, churros, or similar late-night food. MX$10,000" [ref=e207] [cursor=pointer]:
+            - time [ref=e208]: Saturday, 1 May · Late night
+            - heading "Midnight snack" [level=3] [ref=e209]
+            - paragraph [ref=e210]: Blue Venado - Tacos, churros, or similar late-night food.
+            - generic [ref=e211]: MX$10,000
+        - article [ref=e212]:
+          - generic [ref=e213]: "21"
+          - button "Saturday, 1 May · Party Photobooth / polaroid station Blue Venado - Optional guest activity during dancing. MX$5,000" [ref=e214] [cursor=pointer]:
+            - time [ref=e215]: Saturday, 1 May · Party
+            - heading "Photobooth / polaroid station" [level=3] [ref=e216]
+            - paragraph [ref=e217]: Blue Venado - Optional guest activity during dancing.
+            - generic [ref=e218]: MX$5,000
+      - generic [ref=e219]:
+        - generic [ref=e220]:
+          - heading "Step costs" [level=3] [ref=e221]
+          - paragraph [ref=e222]: Edit time, place, notes, and cost logic for each part of the weekend.
+        - button "Add timeline step" [ref=e223] [cursor=pointer]
+      - generic [ref=e224]:
+        - article [ref=e225]:
+          - generic [ref=e226]:
+            - generic [ref=e227]: Use
+            - checkbox "Use Christian blessings" [checked] [ref=e228]
+          - generic [ref=e229]:
+            - generic [ref=e230]: Day
+            - textbox "Day" [ref=e231]: Friday, 30 Apr
+          - generic [ref=e232]:
+            - generic [ref=e233]: Time
+            - textbox "Time" [ref=e234]: 9:00 AM
+          - generic [ref=e235]:
+            - generic [ref=e236]: Step
+            - textbox "Step" [ref=e237]: Christian blessings
+          - generic [ref=e238]:
+            - generic [ref=e239]: Location
+            - textbox "Location" [ref=e240]: TBD
+          - generic [ref=e241]:
+            - generic [ref=e242]: Cost
+            - spinbutton "Cost" [ref=e243]: "0"
+          - generic [ref=e244]:
+            - generic [ref=e245]: Scale
+            - combobox "Scale" [ref=e246]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e247]:
+            - generic [ref=e248]: Cost group
+            - combobox "Cost group" [ref=e249]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e250]:
+            - generic [ref=e251]: Notes
+            - textbox "Notes" [ref=e252]: Optional for guests.
+          - generic [ref=e253]:
+            - generic [ref=e254]: Fixed
+            - strong [ref=e255]: MX$0
+          - button "Remove Christian blessings" [ref=e256] [cursor=pointer]: x
+        - article [ref=e257]:
+          - generic [ref=e258]:
+            - generic [ref=e259]: Use
+            - checkbox "Use Meet guests at Playa del Carmen Ferry Port" [checked] [ref=e260]
+          - generic [ref=e261]:
+            - generic [ref=e262]: Day
+            - textbox "Day" [ref=e263]: Friday, 30 Apr
+          - generic [ref=e264]:
+            - generic [ref=e265]: Time
+            - textbox "Time" [ref=e266]: 1:30 PM
+          - generic [ref=e267]:
+            - generic [ref=e268]: Step
+            - textbox "Step" [ref=e269]: Meet guests at Playa del Carmen Ferry Port
+          - generic [ref=e270]:
+            - generic [ref=e271]: Location
+            - textbox "Location" [ref=e272]: Playa del Carmen Ferry Port
+          - generic [ref=e273]:
+            - generic [ref=e274]: Cost
+            - spinbutton "Cost" [ref=e275]: "0"
+          - generic [ref=e276]:
+            - generic [ref=e277]: Scale
+            - combobox "Scale" [ref=e278]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e279]:
+            - generic [ref=e280]: Cost group
+            - combobox "Cost group" [ref=e281]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e282]:
+            - generic [ref=e283]: Notes
+            - textbox "Notes" [ref=e284]: Gather guests before traveling to Cozumel.
+          - generic [ref=e285]:
+            - generic [ref=e286]: Fixed
+            - strong [ref=e287]: MX$0
+          - button "Remove Meet guests at Playa del Carmen Ferry Port" [ref=e288] [cursor=pointer]: x
+        - article [ref=e289]:
+          - generic [ref=e290]:
+            - generic [ref=e291]: Use
+            - checkbox "Use Cozumel boat trip and icebreaker" [checked] [ref=e292]
+          - generic [ref=e293]:
+            - generic [ref=e294]: Day
+            - textbox "Day" [ref=e295]: Friday, 30 Apr
+          - generic [ref=e296]:
+            - generic [ref=e297]: Time
+            - textbox "Time" [ref=e298]: Afternoon
+          - generic [ref=e299]:
+            - generic [ref=e300]: Step
+            - textbox "Step" [ref=e301]: Cozumel boat trip and icebreaker
+          - generic [ref=e302]:
+            - generic [ref=e303]: Location
+            - textbox "Location" [ref=e304]: Cozumel
+          - generic [ref=e305]:
+            - generic [ref=e306]: Cost
+            - spinbutton "Cost" [ref=e307]: "300"
+          - generic [ref=e308]:
+            - generic [ref=e309]: Scale
+            - combobox "Scale" [ref=e310]:
+              - option "Fixed cost"
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest" [selected]
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e311]:
+            - generic [ref=e312]: Cost group
+            - combobox "Cost group" [ref=e313]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e314]:
+            - generic [ref=e315]: Notes
+            - textbox "Notes" [ref=e316]: Swimming, snorkelling, rays, and guest introductions.
+          - generic [ref=e317]:
+            - generic [ref=e318]: MX$300 x Friday guests
+            - strong [ref=e319]: MX$30,000
+          - button "Remove Cozumel boat trip and icebreaker" [ref=e320] [cursor=pointer]: x
+        - article [ref=e321]:
+          - generic [ref=e322]:
+            - generic [ref=e323]: Use
+            - checkbox "Use Return to Playa del Carmen" [checked] [ref=e324]
+          - generic [ref=e325]:
+            - generic [ref=e326]: Day
+            - textbox "Day" [ref=e327]: Friday, 30 Apr
+          - generic [ref=e328]:
+            - generic [ref=e329]: Time
+            - textbox "Time" [ref=e330]: Late afternoon
+          - generic [ref=e331]:
+            - generic [ref=e332]: Step
+            - textbox "Step" [ref=e333]: Return to Playa del Carmen
+          - generic [ref=e334]:
+            - generic [ref=e335]: Location
+            - textbox "Location" [ref=e336]: Playa del Carmen
+          - generic [ref=e337]:
+            - generic [ref=e338]: Cost
+            - spinbutton "Cost" [ref=e339]: "0"
+          - generic [ref=e340]:
+            - generic [ref=e341]: Scale
+            - combobox "Scale" [ref=e342]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e343]:
+            - generic [ref=e344]: Cost group
+            - combobox "Cost group" [ref=e345]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e346]:
+            - generic [ref=e347]: Notes
+            - textbox "Notes" [ref=e348]: Return in the late afternoon / early evening.
+          - generic [ref=e349]:
+            - generic [ref=e350]: Fixed
+            - strong [ref=e351]: MX$0
+          - button "Remove Return to Playa del Carmen" [ref=e352] [cursor=pointer]: x
+        - article [ref=e353]:
+          - generic [ref=e354]:
+            - generic [ref=e355]: Use
+            - checkbox "Use Preparation and make-up" [checked] [ref=e356]
+          - generic [ref=e357]:
+            - generic [ref=e358]: Day
+            - textbox "Day" [ref=e359]: Saturday, 1 May
+          - generic [ref=e360]:
+            - generic [ref=e361]: Time
+            - textbox "Time" [ref=e362]: 1:00-3:45 PM
+          - generic [ref=e363]:
+            - generic [ref=e364]: Step
+            - textbox "Step" [ref=e365]: Preparation and make-up
+          - generic [ref=e366]:
+            - generic [ref=e367]: Location
+            - textbox "Location" [ref=e368]: "Mariana: Blue Venado bridal suite / Cedric: hotel"
+          - generic [ref=e369]:
+            - generic [ref=e370]: Cost
+            - spinbutton "Cost" [ref=e371]: "8000"
+          - generic [ref=e372]:
+            - generic [ref=e373]: Scale
+            - combobox "Scale" [ref=e374]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e375]:
+            - generic [ref=e376]: Cost group
+            - combobox "Cost group" [ref=e377]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e378]:
+            - generic [ref=e379]: Notes
+            - textbox "Notes" [ref=e380]: Hair and makeup assigned here; personal outfits are a general cost.
+          - generic [ref=e381]:
+            - generic [ref=e382]: Fixed
+            - strong [ref=e383]: MX$8,000
+          - button "Remove Preparation and make-up" [ref=e384] [cursor=pointer]: x
+        - article [ref=e385]:
+          - generic [ref=e386]:
+            - generic [ref=e387]: Use
+            - checkbox "Use Transportation to Cenote" [checked] [ref=e388]
+          - generic [ref=e389]:
+            - generic [ref=e390]: Day
+            - textbox "Day" [ref=e391]: Saturday, 1 May
+          - generic [ref=e392]:
+            - generic [ref=e393]: Time
+            - textbox "Time" [ref=e394]: 3:45-4:30 PM
+          - generic [ref=e395]:
+            - generic [ref=e396]: Step
+            - textbox "Step" [ref=e397]: Transportation to Cenote
+          - generic [ref=e398]:
+            - generic [ref=e399]: Location
+            - textbox "Location" [ref=e400]: Hotel / Blue Venado to Cenote
+          - generic [ref=e401]:
+            - generic [ref=e402]: Cost
+            - spinbutton "Cost" [ref=e403]: "9100"
+          - generic [ref=e404]:
+            - generic [ref=e405]: Scale
+            - combobox "Scale" [ref=e406]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e407]:
+            - generic [ref=e408]: Cost group
+            - combobox "Cost group" [ref=e409]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e410]:
+            - generic [ref=e411]: Notes
+            - textbox "Notes" [ref=e412]: Who goes with what still TBD. Half of the guest transport budget.
+          - generic [ref=e413]:
+            - generic [ref=e414]: Fixed
+            - strong [ref=e415]: MX$9,100
+          - button "Remove Transportation to Cenote" [ref=e416] [cursor=pointer]: x
+        - article [ref=e417]:
+          - generic [ref=e418]:
+            - generic [ref=e419]: Use
+            - checkbox "Use Meeting at Cenote" [checked] [ref=e420]
+          - generic [ref=e421]:
+            - generic [ref=e422]: Day
+            - textbox "Day" [ref=e423]: Saturday, 1 May
+          - generic [ref=e424]:
+            - generic [ref=e425]: Time
+            - textbox "Time" [ref=e426]: 4:30 PM
+          - generic [ref=e427]:
+            - generic [ref=e428]: Step
+            - textbox "Step" [ref=e429]: Meeting at Cenote
+          - generic [ref=e430]:
+            - generic [ref=e431]: Location
+            - textbox "Location" [ref=e432]: Cenote
+          - generic [ref=e433]:
+            - generic [ref=e434]: Cost
+            - spinbutton "Cost" [ref=e435]: "0"
+          - generic [ref=e436]:
+            - generic [ref=e437]: Scale
+            - combobox "Scale" [ref=e438]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e439]:
+            - generic [ref=e440]: Cost group
+            - combobox "Cost group" [ref=e441]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e442]:
+            - generic [ref=e443]: Notes
+            - textbox "Notes" [ref=e444]: Guest arrival and grouping before ritual.
+          - generic [ref=e445]:
+            - generic [ref=e446]: Fixed
+            - strong [ref=e447]: MX$0
+          - button "Remove Meeting at Cenote" [ref=e448] [cursor=pointer]: x
+        - article [ref=e449]:
+          - generic [ref=e450]:
+            - generic [ref=e451]: Use
+            - checkbox "Use Ceremony setup, officiant and altar decor" [checked] [ref=e452]
+          - generic [ref=e453]:
+            - generic [ref=e454]: Day
+            - textbox "Day" [ref=e455]: Saturday, 1 May
+          - generic [ref=e456]:
+            - generic [ref=e457]: Time
+            - textbox "Time" [ref=e458]: 4:30-4:45 PM
+          - generic [ref=e459]:
+            - generic [ref=e460]: Step
+            - textbox "Step" [ref=e461]: Ceremony setup, officiant and altar decor
+          - generic [ref=e462]:
+            - generic [ref=e463]: Location
+            - textbox "Location" [ref=e464]: Cenote
+          - generic [ref=e465]:
+            - generic [ref=e466]: Cost
+            - spinbutton "Cost" [ref=e467]: "18000"
+          - generic [ref=e468]:
+            - generic [ref=e469]: Scale
+            - combobox "Scale" [ref=e470]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e471]:
+            - generic [ref=e472]: Cost group
+            - combobox "Cost group" [ref=e473]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e474]:
+            - generic [ref=e475]: Notes
+            - textbox "Notes" [ref=e476]: Officiant/legal paperwork plus arch/altar decor assigned to the ceremony moment.
+          - generic [ref=e477]:
+            - generic [ref=e478]: Fixed
+            - strong [ref=e479]: MX$18,000
+          - button "Remove Ceremony setup, officiant and altar decor" [ref=e480] [cursor=pointer]: x
+        - article [ref=e481]:
+          - generic [ref=e482]:
+            - generic [ref=e483]: Use
+            - checkbox "Use Maya Wedding Ritual" [checked] [ref=e484]
+          - generic [ref=e485]:
+            - generic [ref=e486]: Day
+            - textbox "Day" [ref=e487]: Saturday, 1 May
+          - generic [ref=e488]:
+            - generic [ref=e489]: Time
+            - textbox "Time" [ref=e490]: 4:45-5:30 PM
+          - generic [ref=e491]:
+            - generic [ref=e492]: Step
+            - textbox "Step" [ref=e493]: Maya Wedding Ritual
+          - generic [ref=e494]:
+            - generic [ref=e495]: Location
+            - textbox "Location" [ref=e496]: Cenote
+          - generic [ref=e497]:
+            - generic [ref=e498]: Cost
+            - spinbutton "Cost" [ref=e499]: "1600"
+          - generic [ref=e500]:
+            - generic [ref=e501]: Scale
+            - combobox "Scale" [ref=e502]:
+              - option "Fixed cost"
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras" [selected]
+              - option "Extra reception hours"
+          - generic [ref=e503]:
+            - generic [ref=e504]: Cost group
+            - combobox "Cost group" [ref=e505]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e506]:
+            - generic [ref=e507]: Notes
+            - textbox "Notes" [ref=e508]: Only 30 people inside; 1,600 USD base + 100 MXN per extra person.
+          - generic [ref=e509]:
+            - generic [ref=e510]: $1,600 x FX + cenote extras
+            - strong [ref=e511]: MX$30,600
+          - button "Remove Maya Wedding Ritual" [ref=e512] [cursor=pointer]: x
+        - article [ref=e513]:
+          - generic [ref=e514]:
+            - generic [ref=e515]: Use
+            - checkbox "Use Photography coverage" [checked] [ref=e516]
+          - generic [ref=e517]:
+            - generic [ref=e518]: Day
+            - textbox "Day" [ref=e519]: Saturday, 1 May
+          - generic [ref=e520]:
+            - generic [ref=e521]: Time
+            - textbox "Time" [ref=e522]: 4:45-6:30 PM
+          - generic [ref=e523]:
+            - generic [ref=e524]: Step
+            - textbox "Step" [ref=e525]: Photography coverage
+          - generic [ref=e526]:
+            - generic [ref=e527]: Location
+            - textbox "Location" [ref=e528]: Cenote and Blue Venado
+          - generic [ref=e529]:
+            - generic [ref=e530]: Cost
+            - spinbutton "Cost" [ref=e531]: "35000"
+          - generic [ref=e532]:
+            - generic [ref=e533]: Scale
+            - combobox "Scale" [ref=e534]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e535]:
+            - generic [ref=e536]: Cost group
+            - combobox "Cost group" [ref=e537]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e538]:
+            - generic [ref=e539]: Notes
+            - textbox "Notes" [ref=e540]: Covers photographer question and photoshoot window.
+          - generic [ref=e541]:
+            - generic [ref=e542]: Fixed
+            - strong [ref=e543]: MX$35,000
+          - button "Remove Photography coverage" [ref=e544] [cursor=pointer]: x
+        - article [ref=e545]:
+          - generic [ref=e546]:
+            - generic [ref=e547]: Use
+            - checkbox "Use Videography coverage" [checked] [ref=e548]
+          - generic [ref=e549]:
+            - generic [ref=e550]: Day
+            - textbox "Day" [ref=e551]: Saturday, 1 May
+          - generic [ref=e552]:
+            - generic [ref=e553]: Time
+            - textbox "Time" [ref=e554]: 4:45-9:00 PM
+          - generic [ref=e555]:
+            - generic [ref=e556]: Step
+            - textbox "Step" [ref=e557]: Videography coverage
+          - generic [ref=e558]:
+            - generic [ref=e559]: Location
+            - textbox "Location" [ref=e560]: Cenote and Blue Venado
+          - generic [ref=e561]:
+            - generic [ref=e562]: Cost
+            - spinbutton "Cost" [ref=e563]: "25000"
+          - generic [ref=e564]:
+            - generic [ref=e565]: Scale
+            - combobox "Scale" [ref=e566]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e567]:
+            - generic [ref=e568]: Cost group
+            - combobox "Cost group" [ref=e569]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e570]:
+            - generic [ref=e571]: Notes
+            - textbox "Notes" [ref=e572]: Optional video / drone coverage.
+          - generic [ref=e573]:
+            - generic [ref=e574]: Fixed
+            - strong [ref=e575]: MX$25,000
+          - button "Remove Videography coverage" [ref=e576] [cursor=pointer]: x
+        - article [ref=e577]:
+          - generic [ref=e578]:
+            - generic [ref=e579]: Use
+            - checkbox "Use Transportation to Blue Venado" [checked] [ref=e580]
+          - generic [ref=e581]:
+            - generic [ref=e582]: Day
+            - textbox "Day" [ref=e583]: Saturday, 1 May
+          - generic [ref=e584]:
+            - generic [ref=e585]: Time
+            - textbox "Time" [ref=e586]: 5:30-6:00 PM
+          - generic [ref=e587]:
+            - generic [ref=e588]: Step
+            - textbox "Step" [ref=e589]: Transportation to Blue Venado
+          - generic [ref=e590]:
+            - generic [ref=e591]: Location
+            - textbox "Location" [ref=e592]: Cenote to Blue Venado
+          - generic [ref=e593]:
+            - generic [ref=e594]: Cost
+            - spinbutton "Cost" [ref=e595]: "9100"
+          - generic [ref=e596]:
+            - generic [ref=e597]: Scale
+            - combobox "Scale" [ref=e598]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e599]:
+            - generic [ref=e600]: Cost group
+            - combobox "Cost group" [ref=e601]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e602]:
+            - generic [ref=e603]: Notes
+            - textbox "Notes" [ref=e604]: Second transport leg. Half of the guest transport budget.
+          - generic [ref=e605]:
+            - generic [ref=e606]: Fixed
+            - strong [ref=e607]: MX$9,100
+          - button "Remove Transportation to Blue Venado" [ref=e608] [cursor=pointer]: x
+        - article [ref=e609]:
+          - generic [ref=e610]:
+            - generic [ref=e611]: Use
+            - checkbox "Use Cocktail reception and photoshoot" [checked] [ref=e612]
+          - generic [ref=e613]:
+            - generic [ref=e614]: Day
+            - textbox "Day" [ref=e615]: Saturday, 1 May
+          - generic [ref=e616]:
+            - generic [ref=e617]: Time
+            - textbox "Time" [ref=e618]: 6:00-6:30 PM
+          - generic [ref=e619]:
+            - generic [ref=e620]: Step
+            - textbox "Step" [ref=e621]: Cocktail reception and photoshoot
+          - generic [ref=e622]:
+            - generic [ref=e623]: Location
+            - textbox "Location" [ref=e624]: Blue Venado
+          - generic [ref=e625]:
+            - generic [ref=e626]: Cost
+            - spinbutton "Cost" [ref=e627]: "4000"
+          - generic [ref=e628]:
+            - generic [ref=e629]: Scale
+            - combobox "Scale" [ref=e630]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e631]:
+            - generic [ref=e632]: Cost group
+            - combobox "Cost group" [ref=e633]:
+              - option "External/weekend"
+              - option "Venue add-on" [selected]
+          - generic [ref=e634]:
+            - generic [ref=e635]: Notes
+            - textbox "Notes" [ref=e636]: Includes mezcal / tequila tasting and ceremony-cocktail sound package.
+          - generic [ref=e637]:
+            - generic [ref=e638]: Fixed
+            - strong [ref=e639]: MX$4,000
+          - button "Remove Cocktail reception and photoshoot" [ref=e640] [cursor=pointer]: x
+        - article [ref=e641]:
+          - generic [ref=e642]:
+            - generic [ref=e643]: Use
+            - checkbox "Use Starter" [checked] [ref=e644]
+          - generic [ref=e645]:
+            - generic [ref=e646]: Day
+            - textbox "Day" [ref=e647]: Saturday, 1 May
+          - generic [ref=e648]:
+            - generic [ref=e649]: Time
+            - textbox "Time" [ref=e650]: 6:30-7:00 PM
+          - generic [ref=e651]:
+            - generic [ref=e652]: Step
+            - textbox "Step" [ref=e653]: Starter
+          - generic [ref=e654]:
+            - generic [ref=e655]: Location
+            - textbox "Location" [ref=e656]: Blue Venado
+          - generic [ref=e657]:
+            - generic [ref=e658]: Cost
+            - spinbutton "Cost" [ref=e659]: "0"
+          - generic [ref=e660]:
+            - generic [ref=e661]: Scale
+            - combobox "Scale" [ref=e662]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e663]:
+            - generic [ref=e664]: Cost group
+            - combobox "Cost group" [ref=e665]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e666]:
+            - generic [ref=e667]: Notes
+            - textbox "Notes" [ref=e668]: Included in Gold package dinner.
+          - generic [ref=e669]:
+            - generic [ref=e670]: Fixed
+            - strong [ref=e671]: MX$0
+          - button "Remove Starter" [ref=e672] [cursor=pointer]: x
+        - article [ref=e673]:
+          - generic [ref=e674]:
+            - generic [ref=e675]: Use
+            - checkbox "Use Mariachi performance" [checked] [ref=e676]
+          - generic [ref=e677]:
+            - generic [ref=e678]: Day
+            - textbox "Day" [ref=e679]: Saturday, 1 May
+          - generic [ref=e680]:
+            - generic [ref=e681]: Time
+            - textbox "Time" [ref=e682]: 7:00-7:30 PM
+          - generic [ref=e683]:
+            - generic [ref=e684]: Step
+            - textbox "Step" [ref=e685]: Mariachi performance
+          - generic [ref=e686]:
+            - generic [ref=e687]: Location
+            - textbox "Location" [ref=e688]: Blue Venado
+          - generic [ref=e689]:
+            - generic [ref=e690]: Cost
+            - spinbutton "Cost" [ref=e691]: "0"
+          - generic [ref=e692]:
+            - generic [ref=e693]: Scale
+            - combobox "Scale" [ref=e694]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e695]:
+            - generic [ref=e696]: Cost group
+            - combobox "Cost group" [ref=e697]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e698]:
+            - generic [ref=e699]: Notes
+            - textbox "Notes" [ref=e700]: Pronto pago promotion secured.
+          - generic [ref=e701]:
+            - generic [ref=e702]: Fixed
+            - strong [ref=e703]: MX$0
+          - button "Remove Mariachi performance" [ref=e704] [cursor=pointer]: x
+        - article [ref=e705]:
+          - generic [ref=e706]:
+            - generic [ref=e707]: Use
+            - checkbox "Use Main course" [checked] [ref=e708]
+          - generic [ref=e709]:
+            - generic [ref=e710]: Day
+            - textbox "Day" [ref=e711]: Saturday, 1 May
+          - generic [ref=e712]:
+            - generic [ref=e713]: Time
+            - textbox "Time" [ref=e714]: 7:30-8:00 PM
+          - generic [ref=e715]:
+            - generic [ref=e716]: Step
+            - textbox "Step" [ref=e717]: Main course
+          - generic [ref=e718]:
+            - generic [ref=e719]: Location
+            - textbox "Location" [ref=e720]: Blue Venado
+          - generic [ref=e721]:
+            - generic [ref=e722]: Cost
+            - spinbutton "Cost" [ref=e723]: "0"
+          - generic [ref=e724]:
+            - generic [ref=e725]: Scale
+            - combobox "Scale" [ref=e726]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e727]:
+            - generic [ref=e728]: Cost group
+            - combobox "Cost group" [ref=e729]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e730]:
+            - generic [ref=e731]: Notes
+            - textbox "Notes" [ref=e732]: Included in Gold package dinner.
+          - generic [ref=e733]:
+            - generic [ref=e734]: Fixed
+            - strong [ref=e735]: MX$0
+          - button "Remove Main course" [ref=e736] [cursor=pointer]: x
+        - article [ref=e737]:
+          - generic [ref=e738]:
+            - generic [ref=e739]: Use
+            - checkbox "Use Cedric presentation" [checked] [ref=e740]
+          - generic [ref=e741]:
+            - generic [ref=e742]: Day
+            - textbox "Day" [ref=e743]: Saturday, 1 May
+          - generic [ref=e744]:
+            - generic [ref=e745]: Time
+            - textbox "Time" [ref=e746]: 8:00-8:20 PM
+          - generic [ref=e747]:
+            - generic [ref=e748]: Step
+            - textbox "Step" [ref=e749]: Cedric presentation
+          - generic [ref=e750]:
+            - generic [ref=e751]: Location
+            - textbox "Location" [ref=e752]: Blue Venado
+          - generic [ref=e753]:
+            - generic [ref=e754]: Cost
+            - spinbutton "Cost" [ref=e755]: "0"
+          - generic [ref=e756]:
+            - generic [ref=e757]: Scale
+            - combobox "Scale" [ref=e758]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e759]:
+            - generic [ref=e760]: Cost group
+            - combobox "Cost group" [ref=e761]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e762]:
+            - generic [ref=e763]: Notes
+            - textbox "Notes" [ref=e764]: Presentation / speeches moment.
+          - generic [ref=e765]:
+            - generic [ref=e766]: Fixed
+            - strong [ref=e767]: MX$0
+          - button "Remove Cedric presentation" [ref=e768] [cursor=pointer]: x
+        - article [ref=e769]:
+          - generic [ref=e770]:
+            - generic [ref=e771]: Use
+            - checkbox "Use Dessert" [checked] [ref=e772]
+          - generic [ref=e773]:
+            - generic [ref=e774]: Day
+            - textbox "Day" [ref=e775]: Saturday, 1 May
+          - generic [ref=e776]:
+            - generic [ref=e777]: Time
+            - textbox "Time" [ref=e778]: 8:30-9:00 PM
+          - generic [ref=e779]:
+            - generic [ref=e780]: Step
+            - textbox "Step" [ref=e781]: Dessert
+          - generic [ref=e782]:
+            - generic [ref=e783]: Location
+            - textbox "Location" [ref=e784]: Blue Venado
+          - generic [ref=e785]:
+            - generic [ref=e786]: Cost
+            - spinbutton "Cost" [ref=e787]: "8000"
+          - generic [ref=e788]:
+            - generic [ref=e789]: Scale
+            - combobox "Scale" [ref=e790]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e791]:
+            - generic [ref=e792]: Cost group
+            - combobox "Cost group" [ref=e793]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e794]:
+            - generic [ref=e795]: Notes
+            - textbox "Notes" [ref=e796]: Wedding cake is separate from Gold package.
+          - generic [ref=e797]:
+            - generic [ref=e798]: Fixed
+            - strong [ref=e799]: MX$8,000
+          - button "Remove Dessert" [ref=e800] [cursor=pointer]: x
+        - article [ref=e801]:
+          - generic [ref=e802]:
+            - generic [ref=e803]: Use
+            - checkbox "Use Dance" [checked] [ref=e804]
+          - generic [ref=e805]:
+            - generic [ref=e806]: Day
+            - textbox "Day" [ref=e807]: Saturday, 1 May
+          - generic [ref=e808]:
+            - generic [ref=e809]: Time
+            - textbox "Time" [ref=e810]: 9:00 PM-late
+          - generic [ref=e811]:
+            - generic [ref=e812]: Step
+            - textbox "Step" [ref=e813]: Dance
+          - generic [ref=e814]:
+            - generic [ref=e815]: Location
+            - textbox "Location" [ref=e816]: Blue Venado
+          - generic [ref=e817]:
+            - generic [ref=e818]: Cost
+            - spinbutton "Cost" [ref=e819]: "10000"
+          - generic [ref=e820]:
+            - generic [ref=e821]: Scale
+            - combobox "Scale" [ref=e822]:
+              - option "Fixed cost"
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours" [selected]
+          - generic [ref=e823]:
+            - generic [ref=e824]: Cost group
+            - combobox "Cost group" [ref=e825]:
+              - option "External/weekend"
+              - option "Venue add-on" [selected]
+          - generic [ref=e826]:
+            - generic [ref=e827]: Notes
+            - textbox "Notes" [ref=e828]: "Opening dance: Baby I'm Yours. Second: Come Back And Stay. Third: Bad Bunny TBD."
+          - generic [ref=e829]:
+            - generic [ref=e830]: MX$10,000 x extra hours
+            - strong [ref=e831]: MX$0
+          - button "Remove Dance" [ref=e832] [cursor=pointer]: x
+        - article [ref=e833]:
+          - generic [ref=e834]:
+            - generic [ref=e835]: Use
+            - checkbox "Use Midnight snack" [checked] [ref=e836]
+          - generic [ref=e837]:
+            - generic [ref=e838]: Day
+            - textbox "Day" [ref=e839]: Saturday, 1 May
+          - generic [ref=e840]:
+            - generic [ref=e841]: Time
+            - textbox "Time" [ref=e842]: Late night
+          - generic [ref=e843]:
+            - generic [ref=e844]: Step
+            - textbox "Step" [ref=e845]: Midnight snack
+          - generic [ref=e846]:
+            - generic [ref=e847]: Location
+            - textbox "Location" [ref=e848]: Blue Venado
+          - generic [ref=e849]:
+            - generic [ref=e850]: Cost
+            - spinbutton "Cost" [ref=e851]: "10000"
+          - generic [ref=e852]:
+            - generic [ref=e853]: Scale
+            - combobox "Scale" [ref=e854]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e855]:
+            - generic [ref=e856]: Cost group
+            - combobox "Cost group" [ref=e857]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e858]:
+            - generic [ref=e859]: Notes
+            - textbox "Notes" [ref=e860]: Tacos, churros, or similar late-night food.
+          - generic [ref=e861]:
+            - generic [ref=e862]: Fixed
+            - strong [ref=e863]: MX$10,000
+          - button "Remove Midnight snack" [ref=e864] [cursor=pointer]: x
+        - article [ref=e865]:
+          - generic [ref=e866]:
+            - generic [ref=e867]: Use
+            - checkbox "Use Photobooth / polaroid station" [checked] [ref=e868]
+          - generic [ref=e869]:
+            - generic [ref=e870]: Day
+            - textbox "Day" [ref=e871]: Saturday, 1 May
+          - generic [ref=e872]:
+            - generic [ref=e873]: Time
+            - textbox "Time" [ref=e874]: Party
+          - generic [ref=e875]:
+            - generic [ref=e876]: Step
+            - textbox "Step" [ref=e877]: Photobooth / polaroid station
+          - generic [ref=e878]:
+            - generic [ref=e879]: Location
+            - textbox "Location" [ref=e880]: Blue Venado
+          - generic [ref=e881]:
+            - generic [ref=e882]: Cost
+            - spinbutton "Cost" [ref=e883]: "5000"
+          - generic [ref=e884]:
+            - generic [ref=e885]: Scale
+            - combobox "Scale" [ref=e886]:
+              - option "Fixed cost" [selected]
+              - option "Per guest"
+              - option "Per guest above 100"
+              - option "Per Friday guest"
+              - option "Per cenote guest"
+              - option "Cenote ritual USD + extras"
+              - option "Extra reception hours"
+          - generic [ref=e887]:
+            - generic [ref=e888]: Cost group
+            - combobox "Cost group" [ref=e889]:
+              - option "External/weekend" [selected]
+              - option "Venue add-on"
+          - generic [ref=e890]:
+            - generic [ref=e891]: Notes
+            - textbox "Notes" [ref=e892]: Optional guest activity during dancing.
+          - generic [ref=e893]:
+            - generic [ref=e894]: Fixed
+            - strong [ref=e895]: MX$5,000
+          - button "Remove Photobooth / polaroid station" [ref=e896] [cursor=pointer]: x
+    - generic [ref=e897]:
+      - generic [ref=e898]:
+        - generic [ref=e899]:
+          - generic [ref=e900]:
+            - heading "Cost lines" [level=2] [ref=e901]
+            - paragraph [ref=e902]: Uncheck a row to exclude it, or remove it from this scenario.
+          - button "Restore defaults" [ref=e903] [cursor=pointer]
+        - table [ref=e905]:
+          - rowgroup [ref=e906]:
+            - row "Use Cost Category Calculation Amount" [ref=e907]:
+              - columnheader "Use" [ref=e908]
+              - columnheader "Cost" [ref=e909]
+              - columnheader "Category" [ref=e910]
+              - columnheader "Calculation" [ref=e911]
+              - columnheader "Amount" [ref=e912]
+              - columnheader [ref=e913]
+          - rowgroup [ref=e914]:
+            - row "Use DJ 7 hours DJ 7 hours Gold PDF add-on. Venue Fixed MX$30,000 Remove DJ 7 hours" [ref=e915]:
+              - cell "Use DJ 7 hours" [ref=e916]:
+                - checkbox "Use DJ 7 hours" [checked] [ref=e917]
+              - cell "DJ 7 hours Gold PDF add-on." [ref=e918]:
+                - text: DJ 7 hours
+                - generic [ref=e919]: Gold PDF add-on.
+              - cell "Venue" [ref=e920]:
+                - generic [ref=e921]: Venue
+              - cell "Fixed" [ref=e922]
+              - cell "MX$30,000" [ref=e923]
+              - cell "Remove DJ 7 hours" [ref=e924]:
+                - button "Remove DJ 7 hours" [ref=e925] [cursor=pointer]: x
+            - row "Use Cortina de luces Cortina de luces Reception light curtain. Venue Fixed MX$11,100 Remove Cortina de luces" [ref=e926]:
+              - cell "Use Cortina de luces" [ref=e927]:
+                - checkbox "Use Cortina de luces" [checked] [ref=e928]
+              - cell "Cortina de luces Reception light curtain." [ref=e929]:
+                - text: Cortina de luces
+                - generic [ref=e930]: Reception light curtain.
+              - cell "Venue" [ref=e931]:
+                - generic [ref=e932]: Venue
+              - cell "Fixed" [ref=e933]
+              - cell "MX$11,100" [ref=e934]
+              - cell "Remove Cortina de luces" [ref=e935]:
+                - button "Remove Cortina de luces" [ref=e936] [cursor=pointer]: x
+            - row "Use Flowers and table styling Flowers and table styling Upgrades, bouquet, ceremony flowers, table styling. Decor Fixed MX$33,000 Remove Flowers and table styling" [ref=e937]:
+              - cell "Use Flowers and table styling" [ref=e938]:
+                - checkbox "Use Flowers and table styling" [checked] [ref=e939]
+              - cell "Flowers and table styling Upgrades, bouquet, ceremony flowers, table styling." [ref=e940]:
+                - text: Flowers and table styling
+                - generic [ref=e941]: Upgrades, bouquet, ceremony flowers, table styling.
+              - cell "Decor" [ref=e942]:
+                - generic [ref=e943]: Decor
+              - cell "Fixed" [ref=e944]
+              - cell "MX$33,000" [ref=e945]
+              - cell "Remove Flowers and table styling" [ref=e946]:
+                - button "Remove Flowers and table styling" [ref=e947] [cursor=pointer]: x
+            - row "Use Personal attire Personal attire Gown, accessories, and groom attire. Hair/makeup is on the timeline. Personal Fixed MX$55,000 Remove Personal attire" [ref=e948]:
+              - cell "Use Personal attire" [ref=e949]:
+                - checkbox "Use Personal attire" [checked] [ref=e950]
+              - cell "Personal attire Gown, accessories, and groom attire. Hair/makeup is on the timeline." [ref=e951]:
+                - text: Personal attire
+                - generic [ref=e952]: Gown, accessories, and groom attire. Hair/makeup is on the timeline.
+              - cell "Personal" [ref=e953]:
+                - generic [ref=e954]: Personal
+              - cell "Fixed" [ref=e955]
+              - cell "MX$55,000" [ref=e956]
+              - cell "Remove Personal attire" [ref=e957]:
+                - button "Remove Personal attire" [ref=e958] [cursor=pointer]: x
+            - row "Use Welcome bags Welcome bags Local snacks, sunscreen, itinerary. Guest experience MX$50 x guests MX$6,600 Remove Welcome bags" [ref=e959]:
+              - cell "Use Welcome bags" [ref=e960]:
+                - checkbox "Use Welcome bags" [checked] [ref=e961]
+              - cell "Welcome bags Local snacks, sunscreen, itinerary." [ref=e962]:
+                - text: Welcome bags
+                - generic [ref=e963]: Local snacks, sunscreen, itinerary.
+              - cell "Guest experience" [ref=e964]:
+                - generic [ref=e965]: Guest experience
+              - cell "MX$50 x guests" [ref=e966]
+              - cell "MX$6,600" [ref=e967]
+              - cell "Remove Welcome bags" [ref=e968]:
+                - button "Remove Welcome bags" [ref=e969] [cursor=pointer]: x
+            - row "Use Stationery and signage Stationery and signage Save-the-dates, invites, signage, menus. Stationery Fixed MX$11,000 Remove Stationery and signage" [ref=e970]:
+              - cell "Use Stationery and signage" [ref=e971]:
+                - checkbox "Use Stationery and signage" [checked] [ref=e972]
+              - cell "Stationery and signage Save-the-dates, invites, signage, menus." [ref=e973]:
+                - text: Stationery and signage
+                - generic [ref=e974]: Save-the-dates, invites, signage, menus.
+              - cell "Stationery" [ref=e975]:
+                - generic [ref=e976]: Stationery
+              - cell "Fixed" [ref=e977]
+              - cell "MX$11,000" [ref=e978]
+              - cell "Remove Stationery and signage" [ref=e979]:
+                - button "Remove Stationery and signage" [ref=e980] [cursor=pointer]: x
+            - row "Use Tips / gratuities Tips / gratuities Venue staff and vendor envelopes. Other Fixed MX$10,000 Remove Tips / gratuities" [ref=e981]:
+              - cell "Use Tips / gratuities" [ref=e982]:
+                - checkbox "Use Tips / gratuities" [checked] [ref=e983]
+              - cell "Tips / gratuities Venue staff and vendor envelopes." [ref=e984]:
+                - text: Tips / gratuities
+                - generic [ref=e985]: Venue staff and vendor envelopes.
+              - cell "Other" [ref=e986]:
+                - generic [ref=e987]: Other
+              - cell "Fixed" [ref=e988]
+              - cell "MX$10,000" [ref=e989]
+              - cell "Remove Tips / gratuities" [ref=e990]:
+                - button "Remove Tips / gratuities" [ref=e991] [cursor=pointer]: x
+      - complementary [ref=e992]:
+        - generic [ref=e993]:
+          - heading "Add cost" [level=2] [ref=e994]
+          - generic [ref=e995]:
+            - generic [ref=e996]:
+              - generic [ref=e997]: Name
+              - textbox "Name" [ref=e998]:
+                - /placeholder: e.g. Dance floor
+            - generic [ref=e999]:
+              - generic [ref=e1000]: Category
+              - textbox "Category" [ref=e1001]:
+                - /placeholder: Decor
+            - generic [ref=e1002]:
+              - generic [ref=e1003]: Amount / rate
+              - spinbutton "Amount / rate" [ref=e1004]
+            - generic [ref=e1005]:
+              - generic [ref=e1006]: Scale
+              - combobox "Scale" [ref=e1007]:
+                - option "Fixed cost" [selected]
+                - option "Per guest"
+                - option "Per guest above 100"
+                - option "Per Friday guest"
+                - option "Per cenote guest"
+            - button "Add cost" [ref=e1008] [cursor=pointer]
+        - generic [ref=e1009]:
+          - heading "Breakdown" [level=2] [ref=e1010]
+          - generic [ref=e1011]:
+            - generic [ref=e1012]:
+              - term [ref=e1013]: Base package
+              - definition [ref=e1014]: MX$223,832
+            - generic [ref=e1015]:
+              - term [ref=e1016]: Extra guests before IVA
+              - definition [ref=e1017]: MX$71,626
+            - generic [ref=e1018]:
+              - term [ref=e1019]: Venue add-ons
+              - definition [ref=e1020]: MX$45,100
+            - generic [ref=e1021]:
+              - term [ref=e1022]: Timeline venue add-ons
+              - definition [ref=e1023]: MX$4,000
+            - generic [ref=e1024]:
+              - term [ref=e1025]: Service 15%
+              - definition [ref=e1026]: MX$33,575
+            - generic [ref=e1027]:
+              - term [ref=e1028]: IVA 16%
+              - definition [ref=e1029]: MX$54,489
+            - generic [ref=e1030]:
+              - term [ref=e1031]: Venue total
+              - definition [ref=e1032]: MX$428,622
+            - generic [ref=e1033]:
+              - term [ref=e1034]: Timeline external costs
+              - definition [ref=e1035]: MX$187,800
+            - generic [ref=e1036]:
+              - term [ref=e1037]: External + general costs
+              - definition [ref=e1038]: MX$303,400
+            - generic [ref=e1039]:
+              - term [ref=e1040]: Contingency
+              - definition [ref=e1041]: MX$54,902
+            - generic [ref=e1042]:
+              - term [ref=e1043]: Deposit credit
+              - definition [ref=e1044]: MX$92,500

@@ -1,0 +1,48 @@
+- generic [active] [ref=e1]:
+  - navigation "Primary navigation" [ref=e2]:
+    - link "M & C" [ref=e3] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e4]:
+      - link "Weekend" [ref=e5] [cursor=pointer]:
+        - /url: "#weekend"
+      - link "Details" [ref=e6] [cursor=pointer]:
+        - /url: "#details"
+      - link "RSVP ✦" [ref=e7] [cursor=pointer]:
+        - /url: "#rsvp"
+      - link "Private planner" [ref=e8] [cursor=pointer]:
+        - /url: /planner
+  - group "Language" [ref=e9]:
+    - button "English" [ref=e10] [cursor=pointer]
+    - button "Español" [ref=e18] [cursor=pointer]
+    - button "Nederlands" [ref=e24] [cursor=pointer]
+  - button "Play ocean" [ref=e29] [cursor=pointer]
+  - main [ref=e35]:
+    - main [ref=e36]:
+      - generic [ref=e37]:
+        - generic [ref=e38]:
+          - img "No planned activity · city centre suggestion" [ref=e39]
+          - generic [ref=e40]: OPTIONAL
+        - generic [ref=e41]:
+          - link "← Back to itinerary" [ref=e42] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e43]: A closer look
+          - generic [ref=e44]:
+            - generic [ref=e45]: SUN
+            - generic [ref=e46]: May 2
+          - heading "No planned activity · city centre suggestion" [level=1] [ref=e47]
+          - paragraph [ref=e48]: No activity is planned from our side. If you have not visited Playa del Carmen city centre yet, we recommend exploring it at your own pace.
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - generic [ref=e52]: When
+            - strong [ref=e53]: Sunday
+            - strong [ref=e54]: May 2
+            - emphasis
+          - generic [ref=e55]:
+            - generic [ref=e56]: Where
+            - strong [ref=e57]: Playa del Carmen city centre · no planned meet-up
+            - link "Open city centre map ↗" [ref=e58] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/8NSfLRnafQKzoohi9
+        - generic [ref=e59]:
+          - generic [ref=e60]: Good to know
+          - paragraph [ref=e61]: No activity is planned from our side on Sunday. If you have not visited Playa del Carmen city centre yet, we recommend exploring its streets, shops, and restaurants at your own pace.

@@ -1,0 +1,79 @@
+# Tests
+
+## Test 1 - Updated invitation itinerary [sanity]
+Viewport: desktop (1280x800)
+Covers: 2024 story stamp, Cozumel card, city-centre card, Xcaret card, Holbox note, hotel CTA
+Description: Verifies the guest homepage presents the corrected dates, images, labels, spacing, optional tags, and hotel navigation.
+
+Steps:
+1. Open the guest homepage.
+2. Scroll to the story collage and weekend itinerary.
+3. Open the Where to stay section and select the hotel suggestions button.
+
+Expected: The story stamp reads EST. 2024; the itinerary cards show the corrected titles and destination imagery; Holbox is clearly outside the plan; and the hotel suggestions page opens.
+
+## Test 2 - Event details and location links
+Viewport: desktop (1280x800)
+Covers: event detail routes, timing details, venue names, Google Maps links, dress-code details
+Description: Verifies guests can open event pages and find practical arrival, timing, location, price, swimming, and clothing information.
+
+Steps:
+1. Open the Cozumel, ceremony, celebration, city-centre, Chichen Itza, and Xcaret event routes.
+2. Review the Where and Good to know sections on each page.
+3. Open the visible location links.
+
+Expected: Every event has its updated details and relevant Google Maps links; the ceremony shows Cenote Taak Bi Ha, ends around 6:30 PM, and allows pictures/swimming until 8 PM; the Spanish Chichén Itzá detail includes the 300 MXN local ticket price; beach formal guidance is visible where applicable.
+
+## Test 3 - Planner invitee directory editing and filters
+Viewport: desktop (1280x800)
+Covers: full invitee directory, inline name editing, confirmed/awaiting/declined filters, shared RSVP lookup
+Description: Verifies the private planner can maintain the invitee directory without changing the meaning of confirmed RSVP totals.
+
+Steps:
+1. Open the private planner at /planner.
+2. Confirm the Guest directory section shows Everyone invited, a search field, and All, Confirmed, Awaiting RSVP, and Declined filters.
+3. Search for an invited name and edit it in the directory table.
+4. Save the edit and select Confirmed, Awaiting RSVP, and Declined filters.
+
+Expected: The directory shows all invited names; filters reflect submitted RSVP status; saving an edit persists it; and the confirmed guest list still contains only guests who submitted an attending RSVP.
+
+## Test 4 - Edit confirmed RSVP details and activity answers
+Viewport: desktop (1280x800)
+Covers: RSVP submission, confirmed response table, editable name/contact/attendance fields, optional activity columns, dietary and notes fields
+Description: Verifies a submitted RSVP is visible as one editable response record with every field collected by the guest form.
+
+Setup:
+1. Submit an attending RSVP with a WhatsApp number, dietary note, song request, notes, and Yes/No/Maybe choices for all three optional activities.
+
+Steps:
+1. Open the private planner at /planner.
+2. Scroll to Confirmed guest list and confirm the response table shows the contact, attendance, plus-one, activity, song, dietary, notes, and last-updated columns.
+3. Confirm a separate Not attending section is visible for responses marked as declined.
+4. Edit the response's Attendance, WhatsApp number, one activity choice, and notes.
+5. Save the row and refresh the planner.
+
+Expected: The edited RSVP values persist after refresh; changing Attendance moves the row between Confirmed guest list and Not attending; and both tables remain horizontally scrollable so every submitted field is visible.
+
+## Test 6 - Public RSVP without email
+Viewport: desktop (1280x800)
+Covers: public RSVP form, name and attendance submission without email, optional activity validation
+Description: Verifies guests can complete the public RSVP without being asked for an email address.
+
+Steps:
+1. Open the guest homepage and scroll to the RSVP form.
+2. Select an invited name, choose an attendance answer, and choose Yes, No, or Maybe for each optional activity.
+3. Submit the RSVP without entering an email address.
+
+Expected: The RSVP form contains no email question, the submit button becomes available once the required answers are complete, the RSVP is saved successfully, and the confirmation contains no promise about hotel codes.
+
+## Test 5 - Manually add a planner guest
+Viewport: desktop (1280x800)
+Covers: planner manual RSVP creation, confirmed guest list insertion, optional email for internal additions
+Description: Verifies the planner can add a person who did not submit the public RSVP form.
+
+Steps:
+1. Open the private planner at /planner.
+2. Select Add person above the Confirmed guest list.
+3. Enter a name and save the new row without entering an email address.
+
+Expected: The new person is saved as Confirmed in the planner, with the editable RSVP fields available for later completion.

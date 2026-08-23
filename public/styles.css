@@ -1007,6 +1007,8 @@ h1, h2, h3, p { margin-top: 0; }
   box-shadow: 6px 6px 0 var(--accent);
 }
 .hotel-card .body-text { margin-bottom: 20px; }
+.hotel-promo-link { color: var(--accent); display: inline-block; font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 0.08em; margin: -4px 0 22px; text-decoration: none; text-transform: uppercase; }
+.hotel-promo-link:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 
 .hotel-facts {
   display: grid;

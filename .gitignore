@@ -1,3 +1,4 @@
 .appdeploy
 __pycache__/
 .DS_Store
+.playwright-cli/

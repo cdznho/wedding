@@ -10,7 +10,7 @@ Steps:
 2. Scroll to the story collage and weekend itinerary.
 3. Open the Where to stay section and select the hotel suggestions button.
 
-Expected: The story stamp reads EST. 2024; the itinerary cards show the corrected titles and destination imagery; Holbox is clearly outside the plan; and the hotel suggestions page opens.
+Expected: The story stamp reads EST. 2024; the itinerary cards show the corrected titles and destination imagery; the Where to stay card names Occidental at Xcaret Destination and links to its current promotion; Holbox is clearly outside the plan; and the hotel suggestions page opens.
 
 ## Test 2 - Event details and location links
 Viewport: desktop (1280x800)

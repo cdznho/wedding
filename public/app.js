@@ -87,8 +87,9 @@ const TRANSLATIONS = {
 
     details_chapter: 'Chapter Three · Logistics',
     details_title_a: 'Everything you need to ', details_title_b: 'pack', details_title_c: '.',
-    stay_kicker: '01 — Where to stay', stay_name: 'Arrange your own accommodation',
-    stay_desc: 'No hotel is provided by us, so please arrange your own accommodation. We have included suggestions to help you choose.',
+    stay_kicker: '01 — Where to stay', stay_name: 'Occidental at Xcaret Destination',
+    stay_desc: 'The couple will stay at Occidental at Xcaret Destination from Wednesday, April 28 until Wednesday, May 5. Feel free to stay there too; accommodation is not provided by us.',
+    stay_promo: 'Check the current promotion ↗',
     stay_airport_label: 'Airport', stay_airport_value: 'CUN',
     stay_transfer_label: 'Wedding venue', stay_transfer_value: 'Blue Venado',
     stay_arrival_label: 'Couple arrival', stay_arrival_value: 'Wed Apr 28',
@@ -113,7 +114,7 @@ const TRANSLATIONS = {
     faq_q5: 'Any dietary needs?',
     faq_a5: "Let us know on the RSVP form — we'll make sure everyone is fed and happy.",
     faq_q6: 'Where should I stay?',
-    faq_a6: 'The couple will stay at Vidanta from Wednesday, April 28 until Wednesday, May 5. Feel free to stay in the same hotel or', faq_a6_cta: 'See hotel suggestions ↗', faq_a6_tail: 'The couple will not provide accommodation.',
+    faq_a6: 'The couple will stay at Occidental at Xcaret Destination from Wednesday, April 28 until Wednesday, May 5. Feel free to stay in the same hotel or', faq_a6_cta: 'See hotel suggestions ↗', faq_a6_tail: 'The couple will not provide accommodation.',
 
     rsvp_chapter: 'Chapter Four · Your seat',
     rsvp_title_a: 'Please ', rsvp_title_b: 'RSVP', rsvp_title_c: ' by 1 October 2026.',
@@ -205,8 +206,9 @@ const TRANSLATIONS = {
 
     details_chapter: 'Capítulo Tres · Logística',
     details_title_a: 'Todo lo que necesitas ', details_title_b: 'empacar', details_title_c: '.',
-    stay_kicker: '01 — Dónde hospedarse', stay_name: 'Organiza tu propio alojamiento',
-    stay_desc: 'Nosotros no proporcionamos hotel, así que tendrás que organizar tu propio alojamiento. Hemos incluido algunas sugerencias para ayudarte a elegir.',
+    stay_kicker: '01 — Dónde hospedarse', stay_name: 'Occidental at Xcaret Destination',
+    stay_desc: 'La pareja se hospedará en Occidental at Xcaret Destination del miércoles 28 de abril al miércoles 5 de mayo. Si quieres, puedes alojarte allí también; nosotros no proporcionamos alojamiento.',
+    stay_promo: 'Ver la promoción actual ↗',
     stay_airport_label: 'Aeropuerto', stay_airport_value: 'CUN',
     stay_transfer_label: 'Lugar de la boda', stay_transfer_value: 'Blue Venado',
     stay_arrival_label: 'Llegada pareja', stay_arrival_value: 'Mié 28 abr',
@@ -225,7 +227,7 @@ const TRANSLATIONS = {
     faq_q3: '¿Los niños están invitados?', faq_a3: 'Es un fin de semana enfocado en adultos, pero avísanos si vienes con pequeños — lo resolvemos juntos.',
     faq_q4: '¿Qué pasa en el cenote?', faq_a4: 'La ceremonia del viernes será a las 5 PM en el cenote. Después habrá opción de nadar, así que trae traje de baño y una toalla pequeña.',
     faq_q5: '¿Alguna necesidad alimenticia?', faq_a5: 'Dínoslo en la confirmación — nos aseguraremos de que todos coman bien.',
-    faq_q6: '¿Dónde me hospedo?', faq_a6: 'La pareja se hospedará en Vidanta del miércoles 28 de abril al miércoles 5 de mayo. Si quieres, puedes alojarte en el mismo hotel o', faq_a6_cta: 'Ver sugerencias de hoteles ↗', faq_a6_tail: 'La pareja no proporcionará alojamiento.',
+    faq_q6: '¿Dónde me hospedo?', faq_a6: 'La pareja se hospedará en Occidental at Xcaret Destination del miércoles 28 de abril al miércoles 5 de mayo. Si quieres, puedes alojarte en el mismo hotel o', faq_a6_cta: 'Ver sugerencias de hoteles ↗', faq_a6_tail: 'La pareja no proporcionará alojamiento.',
 
     rsvp_chapter: 'Capítulo Cuatro · Tu lugar',
     rsvp_title_a: 'Por favor ', rsvp_title_b: 'confirma', rsvp_title_c: ' antes del 1 de octubre de 2026.',
@@ -317,8 +319,9 @@ const TRANSLATIONS = {
 
     details_chapter: 'Hoofdstuk Drie · Logistiek',
     details_title_a: 'Alles wat je moet ', details_title_b: 'inpakken', details_title_c: '.',
-    stay_kicker: '01 — Waar te verblijven', stay_name: 'Regel je eigen accommodatie',
-    stay_desc: 'Wij voorzien geen hotel, dus regel zelf je accommodatie. We hebben enkele suggesties toegevoegd om je te helpen kiezen.',
+    stay_kicker: '01 — Waar te verblijven', stay_name: 'Occidental at Xcaret Destination',
+    stay_desc: 'Het koppel verblijft van woensdag 28 april tot woensdag 5 mei in Occidental at Xcaret Destination. Je bent welkom om daar ook te verblijven; wij voorzien geen accommodatie.',
+    stay_promo: 'Bekijk de huidige promotie ↗',
     stay_airport_label: 'Luchthaven', stay_airport_value: 'CUN',
     stay_transfer_label: 'Trouwlocatie', stay_transfer_value: 'Blue Venado',
     stay_arrival_label: 'Aankomst koppel', stay_arrival_value: 'Wo 28 apr',
@@ -337,7 +340,7 @@ const TRANSLATIONS = {
     faq_q3: 'Zijn kinderen welkom?', faq_a3: 'Het is een weekend voor volwassenen, maar laat het weten als je met kleintjes reist — we vinden samen een oplossing.',
     faq_q4: 'Wat gebeurt er bij de cenote?', faq_a4: 'De ceremonie op vrijdag is om 17:00 bij de cenote. Daarna kun je zwemmen, dus neem zwemkleding en een kleine handdoek mee.',
     faq_q5: 'Dieetwensen?', faq_a5: 'Geef het aan op het RSVP-formulier — we zorgen dat iedereen tevreden eet.',
-    faq_q6: 'Waar verblijf ik?', faq_a6: 'Het koppel verblijft van woensdag 28 april tot woensdag 5 mei in Vidanta. Je bent welkom om in hetzelfde hotel te verblijven of', faq_a6_cta: 'Bekijk hotelsuggesties ↗', faq_a6_tail: 'Het koppel voorziet geen accommodatie.',
+    faq_q6: 'Waar verblijf ik?', faq_a6: 'Het koppel verblijft van woensdag 28 april tot woensdag 5 mei in Occidental at Xcaret Destination. Je bent welkom om in hetzelfde hotel te verblijven of', faq_a6_cta: 'Bekijk hotelsuggesties ↗', faq_a6_tail: 'Het koppel voorziet geen accommodatie.',
 
     rsvp_chapter: 'Hoofdstuk Vier · Jouw plek',
     rsvp_title_a: 'Graag ', rsvp_title_b: 'RSVP', rsvp_title_c: ' voor 1 oktober 2026.',
@@ -507,6 +510,7 @@ function buildLangSwitcher() {
       renderDayCards();
       renderHolboxFeature();
       renderHotelFacts();
+      ensureHotelPromoMarkup();
       renderDressTags();
       renderFaq();
       renderRsvpForm();
@@ -1094,6 +1098,24 @@ function showConfetti() {
 }
 
 // ===================== GUEST RENDER =====================
+function ensureHotelPromoMarkup() {
+  const card = document.querySelector('.hotel-card');
+  const description = card?.querySelector('[data-i18n="stay_desc"]');
+  if (!card || !description) return;
+
+  let link = card.querySelector('.hotel-promo-link');
+  if (!link) {
+    link = document.createElement('a');
+    link.className = 'hotel-promo-link';
+    link.href = 'https://www.barcelo.com/en-us/occidental-at-xcaret-destination/';
+    link.target = '_blank';
+    link.rel = 'noreferrer';
+    link.dataset.i18n = 'stay_promo';
+    description.insertAdjacentElement('afterend', link);
+  }
+  link.textContent = t('stay_promo');
+}
+
 function renderGuest() {
   document.body.classList.remove('event-view');
   app.replaceChildren(guestTemplate.content.cloneNode(true));
@@ -1111,6 +1133,7 @@ function renderGuest() {
   renderDayCards();
   renderHolboxFeature();
   renderHotelFacts();
+  ensureHotelPromoMarkup();
   document.querySelector('[data-hotel-options]')?.addEventListener('click', () => navigateTo('/hotels'));
   renderDressTags();
   renderFaq();
@@ -1132,7 +1155,7 @@ function renderHotelsPage() {
       <a class="event-detail-back" href="/">← Back to the invitation</a>
       <div class="section-kicker">Where to stay</div>
       <h1>Three ways to make yourself at home.</h1>
-      <p class="hotels-intro">No hotel is provided by us, so please arrange your own accommodation. The couple will stay at Vidanta from Wednesday, April 28 until Wednesday, May 5, and you can choose Vidanta or another base in Playa del Carmen that fits your trip.</p>
+      <p class="hotels-intro">No hotel is provided by us, so please arrange your own accommodation. The couple will stay at <a class="faq-inline-link" href="https://maps.app.goo.gl/z79v14FGxg6HzB7U9" target="_blank" rel="noreferrer">Occidental at Xcaret Destination</a> from Wednesday, April 28 until Wednesday, May 5. You can choose the same hotel or another base in Playa del Carmen that fits your trip.</p>
       <div class="hotel-options">
         <article class="hotel-option">
           <div class="hotel-option-level">Budget</div>
@@ -1148,9 +1171,10 @@ function renderHotelsPage() {
         </article>
         <article class="hotel-option">
           <div class="hotel-option-level">High-end · couple’s hotel</div>
-          <h2>VidantaWorld Riviera Maya</h2>
-          <p>The couple’s base for the week, with a resort setting and the simplest option for anyone who wants to stay near them.</p>
-          <a href="https://vidantaworld.com/en" target="_blank" rel="noreferrer">Visit the official site ↗</a>
+          <h2>Occidental at Xcaret Destination</h2>
+          <p>The couple’s base for the week. There is currently a promotion on the official website.</p>
+          <a href="https://maps.app.goo.gl/z79v14FGxg6HzB7U9" target="_blank" rel="noreferrer">Open in Google Maps ↗</a>
+          <a href="https://www.barcelo.com/en-us/occidental-at-xcaret-destination/" target="_blank" rel="noreferrer">Check the current promotion ↗</a>
         </article>
       </div>
       <section class="hotel-alternatives">
@@ -1163,12 +1187,6 @@ function renderHotelsPage() {
           <h3>Petit Lafitte Hotel</h3>
           <p>A relaxed beachfront stay north of Playa del Carmen.</p>
           <a href="https://maps.app.goo.gl/zUh9Qsp4uTmx4pgt8?g_st=ic" target="_blank" rel="noreferrer">Open in Google Maps ↗</a>
-        </article>
-        <article class="hotel-alternative">
-          <div class="hotel-alternative-level">High-end alternative</div>
-          <h3>Occidental at Xcaret Destination</h3>
-          <p>A resort option beside Xcaret with an all-in destination feel.</p>
-          <a href="https://maps.app.goo.gl/fuVHEJJsJKxBwCUYA?g_st=ic" target="_blank" rel="noreferrer">Open in Google Maps ↗</a>
         </article>
         <article class="hotel-alternative">
           <div class="hotel-alternative-level">High-end alternative</div>

@@ -441,14 +441,9 @@ async function loadState() {
     state = await api('/api/state');
     stateMode = 'api';
   } catch (error) {
-    try {
-      state = await api('/data/store.json');
-      stateMode = 'static';
-    } catch (fallbackError) {
-      state = { tasks: [], rsvps: [] };
-      stateMode = 'local';
-      console.warn('Using an empty local RSVP state because the planner API is unavailable.', fallbackError);
-    }
+    state = { tasks: [], rsvps: [] };
+    stateMode = 'local';
+    console.warn('Using an empty local RSVP state because the planner API is unavailable.', error);
   }
   try {
     const localRsvps = JSON.parse(localStorage.getItem('mc_local_rsvps') || '[]');

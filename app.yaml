@@ -1,9 +1,0 @@
-runtime: python312
-entrypoint: python server.py
-
-env_variables:
-  HOST: "0.0.0.0"
-  WEDDING_STORE_BUCKET: "firgun-478006-mariana-cedric-wedding-store"
-
-automatic_scaling:
-  max_instances: 2

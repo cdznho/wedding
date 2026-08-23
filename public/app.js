@@ -1717,10 +1717,21 @@ function setupMobileNav() {
   });
 }
 
+function ensureWeddingFavicon() {
+  const href = '/assets/wedding-ring.svg?v=20260823';
+  document.querySelectorAll('link[rel~="icon"], link[rel="apple-touch-icon"]').forEach((link) => link.remove());
+  const link = document.createElement('link');
+  link.rel = 'icon';
+  link.type = 'image/svg+xml';
+  link.href = href;
+  document.head.appendChild(link);
+}
+
 // ===================== BOOT =====================
 buildLangSwitcher();
 setupAudio();
 setupMobileNav();
+ensureWeddingFavicon();
 applyTranslations();
 
 window.addEventListener('popstate', render);

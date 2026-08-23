@@ -1718,7 +1718,7 @@ function setupMobileNav() {
 }
 
 function ensureWeddingFavicon() {
-  const href = '/assets/wedding-ring.svg?v=20260823';
+  const href = '/assets/wedding-ring.svg?v=20260823-emoji';
   document.querySelectorAll('link[rel~="icon"], link[rel="apple-touch-icon"]').forEach((link) => link.remove());
   const link = document.createElement('link');
   link.rel = 'icon';

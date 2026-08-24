@@ -1,0 +1,14 @@
+{
+  "methods": ["google"],
+  "headline": "Private wedding planner",
+  "subtitle": "Sign in with Google to continue.",
+  "style": {
+    "mode": "light",
+    "accentColor": "#c65d4b",
+    "backgroundColor": "#f6f1e8",
+    "panelColor": "#fffdf8",
+    "textColor": "#2a1e18",
+    "fontFamily": "Georgia, 'Times New Roman', serif",
+    "borderRadius": 8
+  }
+}

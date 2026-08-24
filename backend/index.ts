@@ -1,8 +1,17 @@
-import { db, error, json, router } from '@appdeploy/sdk';
+import {
+  db,
+  error,
+  json,
+  requireAdminEmailAllowlist,
+  requireAuth,
+  router,
+} from '@appdeploy/sdk';
 
 const RSVP_TABLE = 'wedding_rsvps';
 const TASK_TABLE = 'wedding_tasks';
 const INVITEE_TABLE = 'wedding_invitees';
+const ADMIN_EMAILS = ['cedric@agenticautomates.com'];
+const plannerAccess = [requireAuth(), requireAdminEmailAllowlist(ADMIN_EMAILS)];
 const ACTIVITY_VALUES = new Set(['yes', 'no', 'maybe', '']);
 
 type Task = {
@@ -154,6 +163,15 @@ function summary(rsvps: RsvpRecord[]) {
   };
 }
 
+function publicRsvp(record: RsvpRecord) {
+  return {
+    id: record.id,
+    primaryName: record.primaryName,
+    attending: record.attending,
+    activities: record.activities,
+  };
+}
+
 function cleanGuests(value: unknown): Guest[] {
   if (!Array.isArray(value)) return [];
   return value
@@ -213,34 +231,58 @@ async function saveRsvp(body: unknown) {
 }
 
 export const handler = router({
-  'GET /api/state': [async () => {
-    const [tasks, rsvps] = await Promise.all([listTasks(), listRsvps()]);
+  'GET /api/state': [
+    ...plannerAccess,
+    async () => {
+      const [tasks, rsvps] = await Promise.all([listTasks(), listRsvps()]);
+      return json({
+        tasks: tasks.map(publicTask),
+        rsvps,
+        summary: summary(rsvps),
+      });
+    },
+  ],
+  'GET /api/public-state': [async () => {
+    const rsvps = await listRsvps();
     return json({
-      tasks: tasks.map(publicTask),
-      rsvps,
+      tasks: [],
+      rsvps: rsvps.map(publicRsvp),
       summary: summary(rsvps),
     });
   }],
-  'GET /api/invitees': [async () => json({ invitees: await listInvitees() })],
-  'POST /api/invitees/seed': [async ({ body }) => {
-    const payload = (body || {}) as Record<string, unknown>;
-    return json({ invitees: await seedInvitees(payload.names) });
-  }],
-  'POST /api/invitees': [async ({ body }) => saveInvitee(body)],
+  'GET /api/invitees': [
+    ...plannerAccess,
+    async () => json({ invitees: await listInvitees() }),
+  ],
+  'GET /api/public-invitees': [async () => json({ invitees: (await listInvitees()).map(({ name }) => ({ name })) })],
+  'POST /api/invitees/seed': [
+    ...plannerAccess,
+    async ({ body }) => {
+      const payload = (body || {}) as Record<string, unknown>;
+      return json({ invitees: await seedInvitees(payload.names) });
+    },
+  ],
+  'POST /api/invitees': [
+    ...plannerAccess,
+    async ({ body }) => saveInvitee(body),
+  ],
   'POST /api/rsvps': [async ({ body }) => saveRsvp(body)],
-  'POST /api/tasks': [async ({ body }) => {
-    const payload = (body || {}) as Record<string, unknown>;
-    const key = String(payload.id || '');
-    const tasks = await listTasks();
-    const existing = tasks.find((task) => task.key === key);
-    if (!existing) return error('Task not found', 404);
-    const record = {
-      ...existing,
-      done: Boolean(payload.done),
-      completed_at: payload.done ? nowIso() : null,
-    };
-    const [updated] = await db.update(TASK_TABLE, [{ id: existing.id, record }]);
-    if (!updated) return error('Unable to update task', 500);
-    return json({ task: publicTask({ ...record, id: existing.id }) });
-  }],
+  'POST /api/tasks': [
+    ...plannerAccess,
+    async ({ body }) => {
+      const payload = (body || {}) as Record<string, unknown>;
+      const key = String(payload.id || '');
+      const tasks = await listTasks();
+      const existing = tasks.find((task) => task.key === key);
+      if (!existing) return error('Task not found', 404);
+      const record = {
+        ...existing,
+        done: Boolean(payload.done),
+        completed_at: payload.done ? nowIso() : null,
+      };
+      const [updated] = await db.update(TASK_TABLE, [{ id: existing.id, record }]);
+      if (!updated) return error('Unable to update task', 500);
+      return json({ task: publicTask({ ...record, id: existing.id }) });
+    },
+  ],
 });

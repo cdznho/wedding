@@ -6,6 +6,8 @@ const plannerTemplate = document.querySelector('#planner-template');
 
 let state = null;
 let stateMode = 'api';
+let stateScope = '';
+let plannerUser = null;
 let inviteeDirectory = Array.isArray(inviteeNames) ? inviteeNames : [];
 let inviteeRecords = [];
 let taskFilter = 'all';
@@ -15,6 +17,7 @@ let currentLang = (() => { try { return localStorage.getItem('mc_lang') || 'en';
 let countdownInterval = null;
 
 const WEDDING_DATE = new Date('2027-05-01T17:00:00-05:00');
+const PLANNER_ADMIN_EMAIL = 'cedric@agenticautomates.com';
 
 // ===================== TRANSLATIONS =====================
 const TRANSLATIONS = {
@@ -407,14 +410,22 @@ function applyTranslations() {
   });
 }
 
-let appDeployApiPromise = null;
+let appDeployClientPromise = null;
+
+async function getAppDeployClient() {
+  if (!window.__APPDEPLOY_APP_ID) return null;
+  if (!appDeployClientPromise) appDeployClientPromise = import('@appdeploy/client');
+  return appDeployClientPromise;
+}
 
 async function getAppDeployApi() {
-  if (!window.__APPDEPLOY_APP_ID) return null;
-  if (!appDeployApiPromise) {
-    appDeployApiPromise = import('@appdeploy/client').then(({ api: client }) => client);
-  }
-  return appDeployApiPromise;
+  const client = await getAppDeployClient();
+  return client?.api || null;
+}
+
+async function getAppDeployAuth() {
+  const client = await getAppDeployClient();
+  return client?.auth || null;
 }
 
 async function api(path, options = {}) {
@@ -439,26 +450,31 @@ async function api(path, options = {}) {
   return response.json();
 }
 
-async function loadState() {
+async function loadState(scope = routeName() === 'planner' ? 'planner' : 'public') {
+  const endpoint = scope === 'planner' ? '/api/state' : '/api/public-state';
   try {
-    state = await api('/api/state');
+    state = await api(endpoint);
     stateMode = 'api';
+    stateScope = scope;
   } catch (error) {
+    if (scope === 'planner') throw error;
     state = { tasks: [], rsvps: [] };
     stateMode = 'local';
+    stateScope = 'local';
     console.warn('Using an empty local RSVP state because the planner API is unavailable.', error);
   }
   try {
     const localRsvps = JSON.parse(localStorage.getItem('mc_local_rsvps') || '[]');
     state.rsvps = [...(state.rsvps || []), ...localRsvps.filter((local) => !(state.rsvps || []).some((record) => record.id === local.id))];
   } catch {}
-  await loadInviteeDirectory();
+  await loadInviteeDirectory(scope);
 }
 
-async function loadInviteeDirectory() {
+async function loadInviteeDirectory(scope = stateScope) {
   try {
-    let result = await api('/api/invitees');
-    if (!Array.isArray(result.invitees) || !result.invitees.length) {
+    const endpoint = scope === 'planner' ? '/api/invitees' : '/api/public-invitees';
+    let result = await api(endpoint);
+    if (scope === 'planner' && (!Array.isArray(result.invitees) || !result.invitees.length)) {
       result = await api('/api/invitees/seed', {
         method: 'POST',
         body: JSON.stringify({ names: inviteeDirectory }),
@@ -1206,6 +1222,95 @@ function renderHotelsPage() {
 }
 
 // ===================== PLANNER =====================
+function isPlannerAdmin(user) {
+  return String(user?.email || '').trim().toLowerCase() === PLANNER_ADMIN_EMAIL;
+}
+
+function renderPlannerAccess(user = null, message = '') {
+  document.body.classList.remove('event-view');
+  document.getElementById('siteNav')?.setAttribute('hidden', '');
+  document.getElementById('langSwitch')?.setAttribute('hidden', '');
+  document.getElementById('audioToggle')?.setAttribute('hidden', '');
+  app.innerHTML = `
+    <main class="planner-access">
+      <section class="planner-access-card">
+        <div class="planner-access-mark" aria-hidden="true">💍</div>
+        <div class="kicker">Private planner</div>
+        <h1>Wedding workspace.</h1>
+        <p>Sign in with Google to access the private planning workspace.</p>
+        ${user?.email ? `<p class="planner-access-account">Signed in as ${escHtml(user.email)}.</p>` : ''}
+        <button class="primary-action" type="button" data-planner-auth-action>${user ? 'Sign out and use another account' : 'Continue with Google'}</button>
+        <p class="planner-access-status" role="status">${escHtml(message)}</p>
+        <a class="planner-access-back" href="/">Return to the guest invitation</a>
+      </section>
+    </main>
+  `;
+  const button = document.querySelector('[data-planner-auth-action]');
+  const status = document.querySelector('.planner-access-status');
+  button?.addEventListener('click', async () => {
+    const auth = await getAppDeployAuth();
+    if (!auth) {
+      if (status) status.textContent = 'Google sign-in is unavailable here. Please use the published invitation link.';
+      return;
+    }
+    button.disabled = true;
+    try {
+      if (user) {
+        await auth.signOut();
+        plannerUser = null;
+        renderPlannerAccess();
+        return;
+      }
+      if (status) status.textContent = 'Opening Google sign-in…';
+      const result = await auth.signIn({ scope: 'openid email profile' });
+      if (!isPlannerAdmin(result.user)) {
+        await auth.signOut();
+        renderPlannerAccess(result.user, `This workspace is reserved for ${PLANNER_ADMIN_EMAIL}.`);
+        return;
+      }
+      plannerUser = result.user;
+      state = null;
+      stateScope = '';
+      await render();
+    } catch (error) {
+      button.disabled = false;
+      if (status) {
+        status.textContent = error?.code === 'popup_blocked'
+          ? 'Please allow pop-ups for Google sign-in and try again.'
+          : error?.code === 'popup_closed'
+            ? 'Sign-in was cancelled.'
+            : 'Sign-in was not completed. Please try again.';
+      }
+      console.error(error);
+    }
+  });
+}
+
+async function ensurePlannerAccess() {
+  const auth = await getAppDeployAuth();
+  if (!auth) {
+    renderPlannerAccess(null, 'Google sign-in is available on the published invitation only.');
+    return false;
+  }
+  try {
+    const user = await auth.getUser();
+    if (!user) {
+      renderPlannerAccess();
+      return false;
+    }
+    if (!isPlannerAdmin(user)) {
+      renderPlannerAccess(user, `This workspace is reserved for ${PLANNER_ADMIN_EMAIL}.`);
+      return false;
+    }
+    plannerUser = user;
+    return true;
+  } catch (error) {
+    renderPlannerAccess(null, 'We could not verify your Google account. Please try again.');
+    console.error(error);
+    return false;
+  }
+}
+
 function renderPlanner() {
   document.body.classList.remove('event-view');
   if (countdownInterval) { clearInterval(countdownInterval); countdownInterval = null; }
@@ -1678,13 +1783,18 @@ function renderEventDetail(eventId) {
 
 // ===================== ROUTER =====================
 async function render() {
-  if (!state) await loadState();
-  if (routeName() === 'event') {
-    renderEventDetail(eventIdFromPath());
-  } else if (routeName() === 'hotels') {
-    renderHotelsPage();
-  } else if (routeName() === 'planner') {
+  const currentRoute = routeName();
+  if (currentRoute === 'planner') {
+    if (!(await ensurePlannerAccess())) return;
+    if (!state || stateScope !== 'planner') await loadState('planner');
     renderPlanner();
+    return;
+  }
+  if (!state || stateScope !== 'public') await loadState('public');
+  if (currentRoute === 'event') {
+    renderEventDetail(eventIdFromPath());
+  } else if (currentRoute === 'hotels') {
+    renderHotelsPage();
   } else {
     renderGuest();
   }

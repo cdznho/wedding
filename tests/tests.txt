@@ -77,3 +77,16 @@ Steps:
 3. Enter a name and save the new row without entering an email address.
 
 Expected: The new person is saved as Confirmed in the planner, with the editable RSVP fields available for later completion.
+
+## Test 7 - Google-protected private planner
+Viewport: desktop (1280x800)
+Covers: Google-only planner sign-in, email allowlist, protected planner data routes, public guest access
+Description: Verifies the planner is not visible to signed-out or unauthorized users while the guest invitation and RSVP remain public.
+
+Steps:
+1. Open /planner while signed out.
+2. Confirm the private access screen appears and no planner data is visible.
+3. Sign in with Google using cedric@agenticautomates.com.
+4. Confirm the planner loads with its checklist, invitee directory, and RSVP tables.
+
+Expected: Signed-out visitors see only the Google sign-in gate; only the allowlisted Google account can load or edit planner data; the guest invitation remains publicly accessible; and planner API requests are rejected without the authorized account.

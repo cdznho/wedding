@@ -120,7 +120,7 @@ const TRANSLATIONS = {
     faq_a6: 'The couple will stay at Occidental at Xcaret Destination from Wednesday, April 28 until Wednesday, May 5. Feel free to stay in the same hotel or', faq_a6_cta: 'See hotel suggestions ↗', faq_a6_tail: 'The couple will not provide accommodation.',
 
     rsvp_chapter: 'Chapter Four · Your seat',
-    rsvp_title_a: 'Please ', rsvp_title_b: 'RSVP', rsvp_title_c: ' by 1 October 2026.',
+    rsvp_title_a: 'Please ', rsvp_title_b: 'RSVP', rsvp_title_c: ' by 1 December 2026.',
     rsvp_name: 'Full name *', rsvp_whatsapp: 'WhatsApp number',
     rsvp_lookup: 'Find your name in the guest list', rsvp_lookup_placeholder: 'Type the first 3 letters of your first name', rsvp_lookup_new: 'New RSVP / enter a different name', rsvp_lookup_help: 'Type the first three letters of your first name to find your invitation.', rsvp_lookup_no_match: 'No invited name matches those letters.',
     rsvp_attending: 'Will you attend? *',
@@ -233,7 +233,7 @@ const TRANSLATIONS = {
     faq_q6: '¿Dónde me hospedo?', faq_a6: 'La pareja se hospedará en Occidental at Xcaret Destination del miércoles 28 de abril al miércoles 5 de mayo. Si quieres, puedes alojarte en el mismo hotel o', faq_a6_cta: 'Ver sugerencias de hoteles ↗', faq_a6_tail: 'La pareja no proporcionará alojamiento.',
 
     rsvp_chapter: 'Capítulo Cuatro · Tu lugar',
-    rsvp_title_a: 'Por favor ', rsvp_title_b: 'confirma', rsvp_title_c: ' antes del 1 de octubre de 2026.',
+    rsvp_title_a: 'Por favor ', rsvp_title_b: 'confirma', rsvp_title_c: ' antes del 1 de diciembre de 2026.',
     rsvp_name: 'Nombre completo *', rsvp_whatsapp: 'Número de WhatsApp',
     rsvp_lookup: 'Busca tu nombre en la lista de invitados', rsvp_lookup_placeholder: 'Escribe las primeras 3 letras de tu nombre', rsvp_lookup_new: 'Nueva confirmación / escribe otro nombre', rsvp_lookup_help: 'Escribe las primeras tres letras de tu nombre para encontrar tu invitación.', rsvp_lookup_no_match: 'No hay ningún invitado con esas letras.',
     rsvp_attending: '¿Asistirás? *',
